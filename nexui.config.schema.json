@@ -1,0 +1,87 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NexUI build config",
+  "type": "object",
+  "properties": {
+    "prefix": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "default": "nx",
+      "description": "Class & CSS variable prefix (.nx-btn, --nx-primary)."
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "all | core | layout | components | utilities | module names (button, card, grid, utilities/spacing...)"
+    },
+    "brand": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Shorthand: { \"primary\": \"#7c3aed\" } generates a full 50\u2013900 scale."
+    },
+    "tokens": {
+      "type": "object",
+      "description": "Deep-merged over tokens/tokens.json (any token can be overridden)."
+    },
+    "tokensFile": {
+      "type": "string",
+      "description": "Path to a complete replacement tokens.json."
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "all",
+          "css",
+          "scss",
+          "less",
+          "js",
+          "react-native",
+          "tailwind",
+          "flutter",
+          "swift",
+          "android",
+          "dotnet",
+          "python",
+          "go",
+          "rust",
+          "php",
+          "java",
+          "ruby"
+        ]
+      }
+    },
+    "locales": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "UI languages bundled into the JS (en is always kept)."
+    },
+    "js": {
+      "type": "boolean",
+      "default": true
+    },
+    "minify": {
+      "type": "boolean",
+      "default": true
+    },
+    "i18n": {
+      "type": "boolean",
+      "default": false,
+      "description": "Also write i18n/*.json."
+    },
+    "outDir": {
+      "type": "string",
+      "default": "nexui"
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

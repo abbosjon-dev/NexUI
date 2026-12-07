@@ -1,0 +1,38 @@
+/*! NexUI v1.0.0 | MIT License | https://github.com/abbosjon-dev/NexUI */
+@layer nx.reset, nx.base, nx.layout, nx.components, nx.utilities;
+/* NexUI — modal (dialog) | requires: core | JS: modal (or native <dialog>) */
+@layer nx.components {
+  .nx-modal {
+    position: fixed; inset: 0; z-index: var(--nx-z-modal);
+    display: none; align-items: center; justify-content: center; padding: var(--nx-space-4);
+    background: var(--nx-overlay);
+  }
+  .nx-modal.is-open { display: flex; animation: nx-fade-in var(--nx-duration-normal) ease-out; }
+  dialog.nx-modal-dialog { border: 0; padding: 0; background: transparent; max-width: none; color: inherit; }
+  dialog.nx-modal-dialog::backdrop { background: var(--nx-overlay); }
+  .nx-modal-content {
+    display: flex; flex-direction: column; width: 100%; max-width: var(--nx-modal-width, 32rem); max-height: calc(100vh - 2rem);
+    background: var(--nx-surface); color: var(--nx-fg); border-radius: var(--nx-radius-xl); box-shadow: var(--nx-shadow-xl);
+    overflow: hidden; animation: nx-pop-in var(--nx-duration-normal) ease-out;
+  }
+  .nx-modal-sm { --nx-modal-width: 24rem; }
+  .nx-modal-lg { --nx-modal-width: 48rem; }
+  .nx-modal-xl { --nx-modal-width: 72rem; }
+  .nx-modal-fullscreen .nx-modal-content { max-width: none; width: 100%; height: 100%; max-height: none; border-radius: 0; }
+  .nx-modal-header { display: flex; align-items: center; justify-content: space-between; gap: var(--nx-space-3); padding: var(--nx-space-4) var(--nx-space-5); border-block-end: 1px solid var(--nx-border); }
+  .nx-modal-title { font-size: var(--nx-font-size-lg); font-weight: var(--nx-font-weight-semibold); margin: 0; }
+  .nx-modal-body { padding: var(--nx-space-5); overflow-y: auto; }
+  .nx-modal-footer { display: flex; justify-content: flex-end; gap: var(--nx-space-2); padding: var(--nx-space-4) var(--nx-space-5); border-block-start: 1px solid var(--nx-border); background: var(--nx-bg-subtle); }
+  .nx-close { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: var(--nx-radius-md); color: var(--nx-fg-muted); font-size: 1.25rem; line-height: 1; }
+  .nx-close:hover { background: var(--nx-bg-muted); color: var(--nx-fg); }
+
+  /* Drawer / offcanvas */
+  .nx-drawer { position: fixed; inset-block: 0; inset-inline-start: 0; z-index: var(--nx-z-modal); width: min(20rem, 85vw); background: var(--nx-surface); box-shadow: var(--nx-shadow-xl); transform: translateX(-100%); visibility: hidden; transition: transform var(--nx-duration-slow), visibility 0s linear var(--nx-duration-slow); display: flex; flex-direction: column; overflow-y: auto; }
+  .nx-drawer-end { inset-inline-start: auto; inset-inline-end: 0; transform: translateX(100%); }
+  [dir="rtl"] .nx-drawer { transform: translateX(100%); }
+  [dir="rtl"] .nx-drawer-end { transform: translateX(-100%); }
+  .nx-drawer.is-open { transform: none; visibility: visible; transition: transform var(--nx-duration-slow), visibility 0s; }
+
+  @keyframes nx-fade-in { from { opacity: 0; } }
+  @keyframes nx-pop-in { from { opacity: 0; transform: translateY(8px) scale(0.98); } }
+}

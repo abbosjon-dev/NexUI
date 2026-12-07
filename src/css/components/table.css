@@ -1,0 +1,20 @@
+/* NexUI — table | requires: core */
+@layer nx.components {
+  .nx-table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--nx-border); border-radius: var(--nx-radius-lg); }
+  .nx-table { width: 100%; border-collapse: collapse; font-size: var(--nx-font-size-sm); color: var(--nx-fg); }
+  .nx-table th, .nx-table td { padding: var(--nx-space-3) var(--nx-space-4); text-align: start; border-block-end: 1px solid var(--nx-border); vertical-align: middle; }
+  .nx-table thead th { font-weight: var(--nx-font-weight-semibold); color: var(--nx-fg-muted); background: var(--nx-bg-subtle); font-size: var(--nx-font-size-xs); text-transform: uppercase; letter-spacing: 0.04em; }
+  .nx-table tbody tr:last-child td { border-block-end: 0; }
+  .nx-table-striped tbody tr:nth-child(even) { background: var(--nx-bg-subtle); }
+  .nx-table-hover tbody tr:hover { background: var(--nx-bg-muted); }
+  .nx-table-compact th, .nx-table-compact td { padding: var(--nx-space-2) var(--nx-space-3); }
+  .nx-table-bordered th, .nx-table-bordered td { border: 1px solid var(--nx-border); }
+
+  /* Stack rows into cards on small screens: add data-label="..." to each <td> */
+  @media (max-width: 575.98px) {
+    .nx-table-stack thead { display: none; }
+    .nx-table-stack tr { display: block; border-block-end: 1px solid var(--nx-border); }
+    .nx-table-stack td { display: flex; justify-content: space-between; gap: var(--nx-space-3); border: 0; }
+    .nx-table-stack td::before { content: attr(data-label); font-weight: var(--nx-font-weight-semibold); color: var(--nx-fg-muted); }
+  }
+}

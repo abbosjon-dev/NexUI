@@ -1,0 +1,25 @@
+/* NexUI — utilities: sizing
+ * AUTO-GENERATED from tokens/tokens.json by scripts/build.mjs. Do not edit by hand. */
+@layer nx.utilities {
+  .nx-w-25 { width: 25%; }
+  .nx-w-50 { width: 50%; }
+  .nx-w-75 { width: 75%; }
+  .nx-w-100 { width: 100%; }
+  .nx-w-auto { width: auto; }
+  .nx-w-screen { width: 100vw; }
+  .nx-w-fit { width: fit-content; }
+  .nx-h-25 { height: 25%; }
+  .nx-h-50 { height: 50%; }
+  .nx-h-75 { height: 75%; }
+  .nx-h-100 { height: 100%; }
+  .nx-h-auto { height: auto; }
+  .nx-h-screen { height: 100vh; height: 100dvh; }
+  .nx-mw-100 { max-width: 100%; }
+  .nx-mh-100 { max-height: 100%; }
+  .nx-min-vh-100 { min-height: 100vh; min-height: 100dvh; }
+  .nx-min-w-0 { min-width: 0; }
+  .nx-aspect-square { aspect-ratio: 1 / 1; }
+  .nx-aspect-video { aspect-ratio: 16 / 9; }
+  .nx-object-cover { object-fit: cover; }
+  .nx-object-contain { object-fit: contain; }
+}

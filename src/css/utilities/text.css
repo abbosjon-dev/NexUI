@@ -1,0 +1,74 @@
+/* NexUI — utilities: text
+ * AUTO-GENERATED from tokens/tokens.json by scripts/build.mjs. Do not edit by hand. */
+@layer nx.utilities {
+  .nx-text-start { text-align: start; }
+  .nx-text-center { text-align: center; }
+  .nx-text-end { text-align: end; }
+  .nx-text-justify { text-align: justify; }
+  @media (min-width: 576px) {
+    .nx-text-sm-start { text-align: start; }
+    .nx-text-sm-center { text-align: center; }
+    .nx-text-sm-end { text-align: end; }
+    .nx-text-sm-justify { text-align: justify; }
+  }
+  @media (min-width: 768px) {
+    .nx-text-md-start { text-align: start; }
+    .nx-text-md-center { text-align: center; }
+    .nx-text-md-end { text-align: end; }
+    .nx-text-md-justify { text-align: justify; }
+  }
+  @media (min-width: 992px) {
+    .nx-text-lg-start { text-align: start; }
+    .nx-text-lg-center { text-align: center; }
+    .nx-text-lg-end { text-align: end; }
+    .nx-text-lg-justify { text-align: justify; }
+  }
+  @media (min-width: 1200px) {
+    .nx-text-xl-start { text-align: start; }
+    .nx-text-xl-center { text-align: center; }
+    .nx-text-xl-end { text-align: end; }
+    .nx-text-xl-justify { text-align: justify; }
+  }
+  @media (min-width: 1400px) {
+    .nx-text-2xl-start { text-align: start; }
+    .nx-text-2xl-center { text-align: center; }
+    .nx-text-2xl-end { text-align: end; }
+    .nx-text-2xl-justify { text-align: justify; }
+  }
+  .nx-text-xs { font-size: var(--nx-font-size-xs); }
+  .nx-text-sm { font-size: var(--nx-font-size-sm); }
+  .nx-text-md { font-size: var(--nx-font-size-md); }
+  .nx-text-lg { font-size: var(--nx-font-size-lg); }
+  .nx-text-xl { font-size: var(--nx-font-size-xl); }
+  .nx-text-2xl { font-size: var(--nx-font-size-2xl); }
+  .nx-text-3xl { font-size: var(--nx-font-size-3xl); }
+  .nx-text-4xl { font-size: var(--nx-font-size-4xl); }
+  .nx-text-5xl { font-size: var(--nx-font-size-5xl); }
+  .nx-fw-light { font-weight: var(--nx-font-weight-light); }
+  .nx-fw-normal { font-weight: var(--nx-font-weight-normal); }
+  .nx-fw-medium { font-weight: var(--nx-font-weight-medium); }
+  .nx-fw-semibold { font-weight: var(--nx-font-weight-semibold); }
+  .nx-fw-bold { font-weight: var(--nx-font-weight-bold); }
+  .nx-lh-tight { line-height: var(--nx-line-height-tight); }
+  .nx-lh-normal { line-height: var(--nx-line-height-normal); }
+  .nx-lh-relaxed { line-height: var(--nx-line-height-relaxed); }
+  .nx-font-sans { font-family: var(--nx-font-family-sans); }
+  .nx-font-mono { font-family: var(--nx-font-family-mono); }
+  .nx-italic { font-style: italic; }
+  .nx-not-italic { font-style: normal; }
+  .nx-uppercase { text-transform: uppercase; }
+  .nx-lowercase { text-transform: lowercase; }
+  .nx-capitalize { text-transform: capitalize; }
+  .nx-underline { text-decoration: underline; }
+  .nx-line-through { text-decoration: line-through; }
+  .nx-no-underline { text-decoration: none; }
+  .nx-truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .nx-text-nowrap { white-space: nowrap; }
+  .nx-text-wrap { white-space: normal; }
+  .nx-text-balance { text-wrap: balance; }
+  .nx-text-break { overflow-wrap: anywhere; word-break: break-word; }
+  .nx-line-clamp-1 { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .nx-line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .nx-line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .nx-line-clamp-4 { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+}

@@ -1,0 +1,30 @@
+/*! NexUI v1.0.0 | MIT License | https://github.com/abbosjon-dev/NexUI */
+@layer nx.reset, nx.base, nx.layout, nx.components, nx.utilities;
+/* NexUI — utilities: position
+ * AUTO-GENERATED from tokens/tokens.json by scripts/build.mjs. Do not edit by hand. */
+@layer nx.utilities {
+  .nx-static { position: static; }
+  .nx-relative { position: relative; }
+  .nx-absolute { position: absolute; }
+  .nx-fixed { position: fixed; }
+  .nx-sticky { position: sticky; }
+  .nx-inset-0 { inset: 0; }
+  .nx-top-0 { inset-block-start: 0; }
+  .nx-bottom-0 { inset-block-end: 0; }
+  .nx-start-0 { inset-inline-start: 0; }
+  .nx-end-0 { inset-inline-end: 0; }
+  .nx-fixed-top { position: fixed; inset-block-start: 0; inset-inline: 0; z-index: var(--nx-z-fixed); }
+  .nx-fixed-bottom { position: fixed; inset-block-end: 0; inset-inline: 0; z-index: var(--nx-z-fixed); }
+  .nx-sticky-top { position: sticky; inset-block-start: 0; z-index: var(--nx-z-sticky); }
+  .nx-z-dropdown { z-index: var(--nx-z-dropdown); }
+  .nx-z-sticky { z-index: var(--nx-z-sticky); }
+  .nx-z-fixed { z-index: var(--nx-z-fixed); }
+  .nx-z-overlay { z-index: var(--nx-z-overlay); }
+  .nx-z-modal { z-index: var(--nx-z-modal); }
+  .nx-z-toast { z-index: var(--nx-z-toast); }
+  .nx-z-tooltip { z-index: var(--nx-z-tooltip); }
+  .nx-z-0 { z-index: 0; }
+  .nx-z-10 { z-index: 10; }
+  .nx-z-20 { z-index: 20; }
+  .nx-z-30 { z-index: 30; }
+}

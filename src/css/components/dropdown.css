@@ -1,0 +1,23 @@
+/* NexUI — dropdown | requires: core | JS: dropdown */
+@layer nx.components {
+  .nx-dropdown { position: relative; display: inline-block; }
+  .nx-dropdown-menu {
+    position: absolute; inset-block-start: calc(100% + 0.25rem); inset-inline-start: 0; z-index: var(--nx-z-dropdown);
+    display: none; min-width: 12rem; padding: var(--nx-space-1);
+    background: var(--nx-surface); border: 1px solid var(--nx-border); border-radius: var(--nx-radius-md); box-shadow: var(--nx-shadow-lg);
+    list-style: none;
+  }
+  .nx-dropdown-menu.is-end { inset-inline-start: auto; inset-inline-end: 0; }
+  .nx-dropdown.is-open > .nx-dropdown-menu, .nx-dropdown-menu.is-open { display: block; animation: nx-fade-in var(--nx-duration-fast); }
+  .nx-dropdown-item {
+    display: flex; align-items: center; gap: var(--nx-space-2); width: 100%;
+    padding: var(--nx-space-2) var(--nx-space-3); border-radius: var(--nx-radius-sm);
+    font-size: var(--nx-font-size-sm); color: var(--nx-fg); text-align: start; text-decoration: none; cursor: pointer;
+  }
+  .nx-dropdown-item:hover, .nx-dropdown-item:focus-visible { background: var(--nx-bg-muted); outline: none; }
+  .nx-dropdown-item.is-active { background: var(--nx-primary-subtle); color: var(--nx-primary-emphasis); }
+  .nx-dropdown-item.is-danger { color: var(--nx-danger); }
+  .nx-dropdown-divider { height: 1px; margin-block: var(--nx-space-1); background: var(--nx-border); }
+  .nx-dropdown-header { padding: var(--nx-space-2) var(--nx-space-3); font-size: var(--nx-font-size-xs); font-weight: var(--nx-font-weight-semibold); color: var(--nx-fg-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  @keyframes nx-fade-in { from { opacity: 0; } }
+}

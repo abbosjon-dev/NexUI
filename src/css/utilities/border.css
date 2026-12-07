@@ -1,0 +1,21 @@
+/* NexUI — utilities: border
+ * AUTO-GENERATED from tokens/tokens.json by scripts/build.mjs. Do not edit by hand. */
+@layer nx.utilities {
+  .nx-border { border: 1px solid var(--nx-border); }
+  .nx-border-0 { border: 0; }
+  .nx-border-t { border-block-start: 1px solid var(--nx-border); }
+  .nx-border-b { border-block-end: 1px solid var(--nx-border); }
+  .nx-border-s { border-inline-start: 1px solid var(--nx-border); }
+  .nx-border-e { border-inline-end: 1px solid var(--nx-border); }
+  .nx-border-strong { border-color: var(--nx-border-strong); }
+  .nx-border-2 { border-width: 2px; }
+  .nx-border-dashed { border-style: dashed; }
+  .nx-rounded-none { border-radius: var(--nx-radius-none); }
+  .nx-rounded-sm { border-radius: var(--nx-radius-sm); }
+  .nx-rounded-md { border-radius: var(--nx-radius-md); }
+  .nx-rounded-lg { border-radius: var(--nx-radius-lg); }
+  .nx-rounded-xl { border-radius: var(--nx-radius-xl); }
+  .nx-rounded-2xl { border-radius: var(--nx-radius-2xl); }
+  .nx-rounded-full { border-radius: var(--nx-radius-full); }
+  .nx-rounded { border-radius: var(--nx-radius-md); }
+}

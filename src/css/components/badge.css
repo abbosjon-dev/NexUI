@@ -1,0 +1,17 @@
+/* NexUI — badge & chip | requires: core */
+@layer nx.components {
+  .nx-badge {
+    display: inline-flex; align-items: center; gap: var(--nx-space-1);
+    padding: 0.125rem 0.5rem; font-size: var(--nx-font-size-xs); font-weight: var(--nx-font-weight-medium); line-height: 1.5;
+    border-radius: var(--nx-radius-full); white-space: nowrap; vertical-align: middle;
+    background: var(--_bg, var(--nx-bg-muted)); color: var(--_fg, var(--nx-fg));
+  }
+  .nx-badge-primary { --_bg: var(--nx-primary-subtle); --_fg: var(--nx-primary-emphasis); }
+  .nx-badge-success { --_bg: var(--nx-success-subtle); --_fg: var(--nx-success-emphasis); }
+  .nx-badge-danger  { --_bg: var(--nx-danger-subtle);  --_fg: var(--nx-danger-emphasis); }
+  .nx-badge-warning { --_bg: var(--nx-warning-subtle); --_fg: var(--nx-warning-emphasis); }
+  .nx-badge-info    { --_bg: var(--nx-info-subtle);    --_fg: var(--nx-info-emphasis); }
+  .nx-badge-solid   { --_bg: var(--nx-primary); --_fg: var(--nx-on-primary); }
+  .nx-badge-dot::before { content: ""; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: currentColor; }
+  .nx-badge-square { border-radius: var(--nx-radius-sm); }
+}

@@ -1,0 +1,19 @@
+/* NexUI — alert | requires: core */
+@layer nx.components {
+  .nx-alert {
+    --_c: var(--nx-info);
+    display: flex; gap: var(--nx-space-3); align-items: flex-start;
+    padding: var(--nx-space-4); border-radius: var(--nx-radius-md);
+    background: var(--_subtle, var(--nx-info-subtle)); color: var(--_emph, var(--nx-info-emphasis));
+    border: 1px solid var(--_border, var(--nx-info-border));
+    border-inline-start: 4px solid var(--_c);
+  }
+  .nx-alert-title { font-weight: var(--nx-font-weight-semibold); margin-block-end: var(--nx-space-1); }
+  .nx-alert-close { margin-inline-start: auto; opacity: 0.7; font-size: 1.25rem; line-height: 1; }
+  .nx-alert-close:hover { opacity: 1; }
+  .nx-alert-primary { --_c: var(--nx-primary); --_subtle: var(--nx-primary-subtle); --_emph: var(--nx-primary-emphasis); --_border: var(--nx-primary-border); }
+  .nx-alert-success { --_c: var(--nx-success); --_subtle: var(--nx-success-subtle); --_emph: var(--nx-success-emphasis); --_border: var(--nx-success-border); }
+  .nx-alert-danger  { --_c: var(--nx-danger);  --_subtle: var(--nx-danger-subtle);  --_emph: var(--nx-danger-emphasis);  --_border: var(--nx-danger-border); }
+  .nx-alert-warning { --_c: var(--nx-warning); --_subtle: var(--nx-warning-subtle); --_emph: var(--nx-warning-emphasis); --_border: var(--nx-warning-border); }
+  .nx-alert-info    { --_c: var(--nx-info);    --_subtle: var(--nx-info-subtle);    --_emph: var(--nx-info-emphasis);    --_border: var(--nx-info-border); }
+}

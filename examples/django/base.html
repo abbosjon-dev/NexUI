@@ -1,0 +1,15 @@
+{# Django / Flask (Jinja2). static/nexui/ ga dist/ ni nusxalang. #}
+{% load static i18n %}
+{% get_current_language as LANG %}
+<!DOCTYPE html>
+<html lang="{{ LANG }}" data-nx-theme="auto">
+<head><link rel="stylesheet" href="{% static 'nexui/css/nexui.min.css' %}"></head>
+<body>
+  <nav class="nx-navbar"><a class="nx-navbar-brand" href="/">Site</a></nav>
+  <main class="nx-container nx-py-8">
+    {% for message in messages %}<div class="nx-alert nx-alert-{{ message.tags|default:'info' }}">{{ message }}</div>{% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+  <script src="{% static 'nexui/js/nexui.min.js' %}" data-nx-locale="{{ LANG }}"></script>
+</body>
+</html>

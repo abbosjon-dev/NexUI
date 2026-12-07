@@ -1,0 +1,16 @@
+/*! NexUI v1.0.0 | MIT License | https://github.com/abbosjon-dev/NexUI */
+@layer nx.reset, nx.base, nx.layout, nx.components, nx.utilities;
+/* NexUI — CSS-only tooltip | requires: core | usage: <span class="nx-tooltip" data-nx-tooltip="Text"> */
+@layer nx.components {
+  .nx-tooltip { position: relative; display: inline-flex; }
+  .nx-tooltip::after {
+    content: attr(data-nx-tooltip); position: absolute; inset-block-end: calc(100% + 0.4rem); inset-inline-start: 50%;
+    z-index: var(--nx-z-tooltip); padding: 0.3rem 0.55rem; border-radius: var(--nx-radius-sm);
+    background: var(--nx-gray-900); color: #fff; font-size: var(--nx-font-size-xs); font-weight: var(--nx-font-weight-medium); white-space: nowrap;
+    opacity: 0; pointer-events: none; transform: translate(-50%, 0.25rem); transition: opacity var(--nx-duration-fast), transform var(--nx-duration-fast);
+  }
+  [dir="rtl"] .nx-tooltip::after { transform: translate(50%, 0.25rem); }
+  .nx-tooltip:hover::after, .nx-tooltip:focus-within::after { opacity: 1; transform: translate(-50%, 0); }
+  [dir="rtl"] .nx-tooltip:hover::after, [dir="rtl"] .nx-tooltip:focus-within::after { transform: translate(50%, 0); }
+  .nx-tooltip[data-nx-placement="bottom"]::after { inset-block-end: auto; inset-block-start: calc(100% + 0.4rem); }
+}

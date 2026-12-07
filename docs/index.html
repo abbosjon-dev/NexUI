@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="uz" data-nx-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NexUI — universal UI toolkit</title>
+  <meta name="description" content="NexUI: Bootstrap uslubidagi, token asosidagi, ko'p tilli va ko'p platformali UI to'plami.">
+  <link rel="stylesheet" href="../dist/css/nexui.css">
+  <style>
+    .demo-swatch { height: 3rem; border-radius: var(--nx-radius-md); }
+    .demo-section { scroll-margin-top: 5rem; }
+    .demo-box { padding: var(--nx-space-3); background: var(--nx-primary-subtle); color: var(--nx-primary-emphasis); border-radius: var(--nx-radius-md); text-align: center; font-size: var(--nx-font-size-sm); }
+  </style>
+</head>
+<body>
+  <nav class="nx-navbar nx-navbar-sticky">
+    <a class="nx-navbar-brand" href="#">⬢ NexUI</a>
+    <button class="nx-navbar-toggle" data-nx-toggle="collapse" data-nx-target="#nav" aria-expanded="false" data-nx-i18n-label="toggleNavigation">☰</button>
+    <div class="nx-navbar-collapse" id="nav">
+      <ul class="nx-navbar-nav">
+        <li><a class="nx-nav-link is-active" href="#buttons">Buttons</a></li>
+        <li><a class="nx-nav-link" href="#forms">Forms</a></li>
+        <li><a class="nx-nav-link" href="#grid">Grid</a></li>
+        <li><a class="nx-nav-link" href="#js">JS</a></li>
+      </ul>
+      <div class="nx-hstack">
+        <select class="nx-select nx-input-sm" data-nx-locale-select aria-label="Language" style="width:auto">
+          <option value="uz">Oʻzbekcha</option><option value="uz-Cyrl">Ўзбекча</option><option value="ru">Русский</option>
+          <option value="en">English</option><option value="tr">Türkçe</option><option value="ar">العربية (RTL)</option><option value="zh">中文</option>
+        </select>
+        <button class="nx-btn nx-btn-ghost nx-btn-icon" data-nx-theme-toggle data-nx-i18n-label="toggleTheme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="nx-container nx-py-8 nx-stack nx-gap-12">
+    <header class="nx-text-center nx-py-8">
+      <span class="nx-badge nx-badge-primary nx-mb-4">v1.0 · zero dependencies</span>
+      <h1 class="nx-text-5xl">Bitta dizayn — barcha platformalar</h1>
+      <p class="nx-text-lg nx-text-muted nx-mx-auto" style="max-width: 42rem">Web, mobil va desktop uchun universal UI to'plami. CSS komponentlar, utility klasslar, va Flutter, SwiftUI, Compose, .NET, Python, Go, Rust uchun dizayn tokenlari.</p>
+      <div class="nx-cluster nx-justify-center nx-mt-6">
+        <button class="nx-btn nx-btn-primary nx-btn-lg" data-nx-toggle="modal" data-nx-target="#demoModal">Modalni ochish</button>
+        <button class="nx-btn nx-btn-outline nx-btn-lg" onclick="NexUI.toast.success('Saqlandi!', { title: NexUI.t('success') })">Toast</button>
+      </div>
+    </header>
+
+    <section id="colors" class="demo-section">
+      <h2>Colors</h2>
+      <div class="nx-grid nx-grid-cols-3 nx-grid-cols-md-6">
+        <div><div class="demo-swatch nx-bg-primary"></div><small>primary</small></div>
+        <div><div class="demo-swatch nx-bg-secondary"></div><small>secondary</small></div>
+        <div><div class="demo-swatch nx-bg-success"></div><small>success</small></div>
+        <div><div class="demo-swatch nx-bg-danger"></div><small>danger</small></div>
+        <div><div class="demo-swatch nx-bg-warning"></div><small>warning</small></div>
+        <div><div class="demo-swatch nx-bg-info"></div><small>info</small></div>
+      </div>
+    </section>
+
+    <section id="buttons" class="demo-section">
+      <h2>Buttons</h2>
+      <div class="nx-cluster nx-mb-4">
+        <button class="nx-btn nx-btn-primary">Primary</button>
+        <button class="nx-btn nx-btn-secondary">Secondary</button>
+        <button class="nx-btn nx-btn-success">Success</button>
+        <button class="nx-btn nx-btn-danger">Danger</button>
+        <button class="nx-btn nx-btn-warning">Warning</button>
+        <button class="nx-btn nx-btn-info">Info</button>
+        <button class="nx-btn">Default</button>
+      </div>
+      <div class="nx-cluster nx-mb-4">
+        <button class="nx-btn nx-btn-outline">Outline</button>
+        <button class="nx-btn nx-btn-outline-primary">Outline primary</button>
+        <button class="nx-btn nx-btn-soft">Soft</button>
+        <button class="nx-btn nx-btn-ghost">Ghost</button>
+        <button class="nx-btn nx-btn-link">Link</button>
+        <button class="nx-btn nx-btn-primary is-loading">Loading</button>
+        <button class="nx-btn nx-btn-primary" disabled>Disabled</button>
+      </div>
+      <div class="nx-cluster">
+        <button class="nx-btn nx-btn-primary nx-btn-xs">XS</button>
+        <button class="nx-btn nx-btn-primary nx-btn-sm">Small</button>
+        <button class="nx-btn nx-btn-primary">Medium</button>
+        <button class="nx-btn nx-btn-primary nx-btn-lg">Large</button>
+        <button class="nx-btn nx-btn-primary nx-btn-pill">Pill</button>
+        <div class="nx-btn-group"><button class="nx-btn nx-btn-outline">Chap</button><button class="nx-btn nx-btn-outline">O'rta</button><button class="nx-btn nx-btn-outline">O'ng</button></div>
+      </div>
+    </section>
+
+    <section id="cards" class="demo-section">
+      <h2>Cards, badges & avatars</h2>
+      <div class="nx-row nx-g-4">
+        <div class="nx-col-12 nx-col-md-4">
+          <div class="nx-card nx-card-hover nx-h-100">
+            <div class="nx-card-body">
+              <div class="nx-hstack nx-mb-3"><span class="nx-avatar">AS</span><div><div class="nx-fw-semibold">Abbosjon</div><small class="nx-text-muted">Developer</small></div></div>
+              <h3 class="nx-card-title">Kartochka</h3>
+              <p class="nx-card-text">Kartochkalar kontentni guruhlash uchun.</p>
+              <span class="nx-badge nx-badge-success nx-badge-dot">Active</span>
+            </div>
+            <div class="nx-card-footer"><button class="nx-btn nx-btn-primary nx-btn-sm">Batafsil</button></div>
+          </div>
+        </div>
+        <div class="nx-col-12 nx-col-md-4">
+          <div class="nx-card nx-h-100">
+            <div class="nx-card-header">Statistika</div>
+            <div class="nx-card-body nx-stack">
+              <div><div class="nx-d-flex nx-justify-between nx-text-sm nx-mb-1"><span>CSS</span><span>72%</span></div><div class="nx-progress"><div class="nx-progress-bar" style="--nx-value:72%"></div></div></div>
+              <div><div class="nx-d-flex nx-justify-between nx-text-sm nx-mb-1"><span>JS</span><span>45%</span></div><div class="nx-progress"><div class="nx-progress-bar is-success is-striped" style="--nx-value:45%"></div></div></div>
+              <div class="nx-avatar-group"><span class="nx-avatar nx-avatar-sm">A</span><span class="nx-avatar nx-avatar-sm">B</span><span class="nx-avatar nx-avatar-sm">C</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="nx-col-12 nx-col-md-4">
+          <div class="nx-card nx-h-100">
+            <div class="nx-card-body nx-stack">
+              <div class="nx-cluster"><span class="nx-badge">Default</span><span class="nx-badge nx-badge-primary">Primary</span><span class="nx-badge nx-badge-danger">Danger</span><span class="nx-badge nx-badge-warning">Warning</span><span class="nx-badge nx-badge-solid">Solid</span></div>
+              <div class="nx-skeleton" style="height:1rem"></div>
+              <div class="nx-skeleton" style="height:1rem;width:70%"></div>
+              <div class="nx-hstack"><span class="nx-spinner"></span><span class="nx-spinner-dots"><span></span><span></span><span></span></span><span class="nx-tooltip" data-nx-tooltip="Tooltip matni" tabindex="0">Hover me</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="alerts" class="demo-section nx-stack nx-gap-3">
+      <h2>Alerts</h2>
+      <div class="nx-alert nx-alert-info" role="alert"><div><div class="nx-alert-title">Maʼlumot</div>Bu informatsion xabar.</div><button class="nx-alert-close" data-nx-dismiss="alert" aria-label="Close">&times;</button></div>
+      <div class="nx-alert nx-alert-success" role="alert">Amal muvaffaqiyatli bajarildi.</div>
+      <div class="nx-alert nx-alert-warning" role="alert">Diqqat: obuna muddati tugayapti.</div>
+      <div class="nx-alert nx-alert-danger" role="alert">Xatolik yuz berdi.</div>
+    </section>
+
+    <section id="forms" class="demo-section">
+      <h2>Forms</h2>
+      <form class="nx-card nx-card-body" onsubmit="event.preventDefault(); NexUI.toast.success('Yuborildi')">
+        <div class="nx-row nx-g-4">
+          <div class="nx-col-12 nx-col-md-6 nx-field nx-mb-0"><label class="nx-label is-required" for="f-name">Ism</label><input id="f-name" class="nx-input" placeholder="Abbosjon" required></div>
+          <div class="nx-col-12 nx-col-md-6 nx-field nx-mb-0"><label class="nx-label" for="f-email">Email</label>
+            <div class="nx-input-group"><span class="nx-input-addon">@</span><input id="f-email" class="nx-input" type="email" placeholder="name@example.com"></div></div>
+          <div class="nx-col-12 nx-col-md-6 nx-field nx-mb-0"><label class="nx-label" for="f-lang">Til</label><select id="f-lang" class="nx-select"><option>Oʻzbekcha</option><option>Русский</option><option>English</option></select></div>
+          <div class="nx-col-12 nx-col-md-6 nx-field nx-mb-0"><label class="nx-label" for="f-bad">Xato maydon</label><input id="f-bad" class="nx-input is-invalid" value="noto'g'ri" aria-invalid="true"><span class="nx-error-text">Iltimos, to'g'ri qiymat kiriting</span></div>
+          <div class="nx-col-12 nx-field nx-mb-0"><label class="nx-label" for="f-msg">Xabar</label><textarea id="f-msg" class="nx-textarea"></textarea><span class="nx-help">Maksimal 500 belgi</span></div>
+          <div class="nx-col-12 nx-cluster nx-gap-6">
+            <label class="nx-check"><input type="checkbox" checked> Eslab qolish</label>
+            <label class="nx-check"><input type="radio" name="r" checked> A</label>
+            <label class="nx-check"><input type="radio" name="r"> B</label>
+            <label class="nx-switch"><input type="checkbox" role="switch" checked> Bildirishnomalar</label>
+          </div>
+          <div class="nx-col-12"><button class="nx-btn nx-btn-primary">Yuborish</button></div>
+        </div>
+      </form>
+    </section>
+
+    <section id="grid" class="demo-section">
+      <h2>Grid</h2>
+      <div class="nx-row nx-g-3 nx-mb-4">
+        <div class="nx-col-12 nx-col-sm-6 nx-col-lg-3"><div class="demo-box">col-lg-3</div></div>
+        <div class="nx-col-12 nx-col-sm-6 nx-col-lg-3"><div class="demo-box">col-lg-3</div></div>
+        <div class="nx-col-12 nx-col-sm-6 nx-col-lg-3"><div class="demo-box">col-lg-3</div></div>
+        <div class="nx-col-12 nx-col-sm-6 nx-col-lg-3"><div class="demo-box">col-lg-3</div></div>
+        <div class="nx-col-md-8"><div class="demo-box">col-md-8</div></div>
+        <div class="nx-col-md-4"><div class="demo-box">col-md-4</div></div>
+      </div>
+      <div class="nx-auto-grid"><div class="demo-box">auto-grid</div><div class="demo-box">auto-grid</div><div class="demo-box">auto-grid</div><div class="demo-box">auto-grid</div></div>
+    </section>
+
+    <section id="table" class="demo-section">
+      <h2>Table</h2>
+      <div class="nx-table-wrap">
+        <table class="nx-table nx-table-hover nx-table-stack">
+          <thead><tr><th>Platforma</th><th>Fayl</th><th>Holat</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Platforma">Flutter</td><td data-label="Fayl"><code>nexui_tokens.dart</code></td><td data-label="Holat"><span class="nx-badge nx-badge-success">Ready</span></td></tr>
+            <tr><td data-label="Platforma">SwiftUI</td><td data-label="Fayl"><code>NexUITokens.swift</code></td><td data-label="Holat"><span class="nx-badge nx-badge-success">Ready</span></td></tr>
+            <tr><td data-label="Platforma">Jetpack Compose</td><td data-label="Fayl"><code>NexUITokens.kt</code></td><td data-label="Holat"><span class="nx-badge nx-badge-success">Ready</span></td></tr>
+            <tr><td data-label="Platforma">.NET MAUI / WPF</td><td data-label="Fayl"><code>NexUI.Light.xaml</code></td><td data-label="Holat"><span class="nx-badge nx-badge-success">Ready</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="js" class="demo-section">
+      <h2>Interactive (JS)</h2>
+      <div class="nx-cluster nx-mb-6">
+        <div class="nx-dropdown">
+          <button class="nx-btn nx-btn-outline" data-nx-toggle="dropdown" aria-haspopup="menu" aria-expanded="false">Dropdown ▾</button>
+          <div class="nx-dropdown-menu" role="menu">
+            <div class="nx-dropdown-header">Amallar</div>
+            <button class="nx-dropdown-item" role="menuitem">Tahrirlash</button>
+            <button class="nx-dropdown-item" role="menuitem">Nusxalash</button>
+            <div class="nx-dropdown-divider"></div>
+            <button class="nx-dropdown-item is-danger" role="menuitem">O'chirish</button>
+          </div>
+        </div>
+        <button class="nx-btn nx-btn-outline" data-nx-toggle="drawer" data-nx-target="#demoDrawer">Drawer</button>
+        <button class="nx-btn nx-btn-outline" onclick="NexUI.toast.error('Server javob bermadi', { title: NexUI.t('error') })">Error toast</button>
+      </div>
+      <div class="nx-tabs">
+        <button class="nx-tab is-active" data-nx-toggle="tab" data-nx-target="#tab-web">Web</button>
+        <button class="nx-tab" data-nx-toggle="tab" data-nx-target="#tab-mobile">Mobile</button>
+        <button class="nx-tab" data-nx-toggle="tab" data-nx-target="#tab-desktop">Desktop</button>
+      </div>
+      <div id="tab-web" class="nx-tab-panel is-active">HTML, React, Vue, Angular, Svelte, Laravel, Django, Rails, ASP.NET…</div>
+      <div id="tab-mobile" class="nx-tab-panel">Flutter, SwiftUI, Jetpack Compose, React Native, Ionic, Capacitor…</div>
+      <div id="tab-desktop" class="nx-tab-panel">Electron, Tauri, WPF, .NET MAUI, Avalonia, PyQt, Fyne, egui…</div>
+
+      <div class="nx-accordion nx-mt-6">
+        <details open><summary>NexUI nima?</summary><div class="nx-accordion-body">Token asosidagi universal UI to'plam.</div></details>
+        <details><summary>JS shartmi?</summary><div class="nx-accordion-body">Yo'q. CSS JS'siz ishlaydi; JS faqat interaktiv komponentlar uchun.</div></details>
+      </div>
+
+      <nav class="nx-mt-6 nx-d-flex nx-justify-between nx-flex-wrap nx-gap-4" aria-label="pagination">
+        <ol class="nx-breadcrumb"><li><a href="#">Bosh sahifa</a></li><li><a href="#">Docs</a></li><li aria-current="page">Komponentlar</li></ol>
+        <ul class="nx-pagination"><li><a class="nx-page-link" href="#">‹</a></li><li><a class="nx-page-link" aria-current="page" href="#">1</a></li><li><a class="nx-page-link" href="#">2</a></li><li><a class="nx-page-link" href="#">3</a></li><li><a class="nx-page-link" href="#">›</a></li></ul>
+      </nav>
+    </section>
+
+    <footer class="nx-border-t nx-pt-6 nx-text-center nx-text-muted nx-text-sm">
+      <span data-nx-i18n="loading"></span> · NexUI · MIT
+    </footer>
+  </main>
+
+  <div class="nx-modal" id="demoModal" aria-labelledby="demoModalTitle" aria-hidden="true">
+    <div class="nx-modal-content">
+      <div class="nx-modal-header"><h3 class="nx-modal-title" id="demoModalTitle">Salom 👋</h3><button class="nx-close" data-nx-dismiss="modal" data-nx-i18n-label="close">&times;</button></div>
+      <div class="nx-modal-body"><p>Bu modal fokusni ushlab turadi, ESC bilan yopiladi va fon bosilganda yopiladi.</p><input class="nx-input" placeholder="Fokus shu yerda"></div>
+      <div class="nx-modal-footer"><button class="nx-btn nx-btn-ghost" data-nx-dismiss="modal" data-nx-i18n="cancel">Cancel</button><button class="nx-btn nx-btn-primary" data-nx-dismiss="modal" data-nx-i18n="confirm">Confirm</button></div>
+    </div>
+  </div>
+
+  <aside class="nx-drawer nx-drawer-end nx-p-6" id="demoDrawer" aria-label="Drawer">
+    <div class="nx-d-flex nx-justify-between nx-items-center nx-mb-4"><h3 class="nx-m-0">Drawer</h3><button class="nx-close" data-nx-dismiss="drawer" data-nx-i18n-label="close">&times;</button></div>
+    <ul class="nx-list"><li class="nx-list-item is-active">Profil</li><li class="nx-list-item">Sozlamalar</li><li class="nx-list-item">Chiqish</li></ul>
+  </aside>
+
+  <script src="../dist/js/nexui.js"></script>
+</body>
+</html>

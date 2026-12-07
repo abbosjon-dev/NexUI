@@ -1,0 +1,27 @@
+/*! NexUI v1.0.0 | MIT License | https://github.com/abbosjon-dev/NexUI */
+@layer nx.reset, nx.base, nx.layout, nx.components, nx.utilities;
+/* NexUI — container & stack layout */
+/* Layout gap variables do NOT inherit, so nesting a .nx-cluster inside a customised .nx-stack is safe. */
+@property --nx-stack-gap { syntax: '<length-percentage>'; inherits: false; initial-value: 16px; }
+@property --nx-hstack-gap { syntax: '<length-percentage>'; inherits: false; initial-value: 12px; }
+@property --nx-cluster-gap { syntax: '<length-percentage>'; inherits: false; initial-value: 8px; }
+
+@layer nx.layout {
+  .nx-container, .nx-container-fluid {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: var(--nx-container-padding, var(--nx-space-4));
+  }
+  .nx-container { max-width: var(--nx-container-max, 1320px); }
+  .nx-container-sm { max-width: 640px; }
+  .nx-container-md { max-width: 768px; }
+  .nx-container-lg { max-width: 1024px; }
+
+  .nx-stack { display: flex; flex-direction: column; gap: var(--nx-stack-gap); }
+  .nx-hstack { display: flex; flex-direction: row; align-items: center; gap: var(--nx-hstack-gap); }
+  .nx-center { display: grid; place-items: center; }
+  .nx-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--nx-cluster-gap); }
+  /* Auto-responsive grid: no media queries needed */
+  .nx-auto-grid { display: grid; gap: var(--nx-space-4); grid-template-columns: repeat(auto-fill, minmax(min(var(--nx-auto-grid-min, 16rem), 100%), 1fr)); }
+  .nx-spacer { flex: 1 1 auto; }
+}

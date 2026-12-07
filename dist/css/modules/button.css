@@ -1,0 +1,60 @@
+/*! NexUI v1.0.0 | MIT License | https://github.com/abbosjon-dev/NexUI */
+@layer nx.reset, nx.base, nx.layout, nx.components, nx.utilities;
+/* NexUI — button  | requires: core */
+@layer nx.components {
+  .nx-btn {
+    --_bg: var(--nx-btn-bg, var(--nx-bg-muted));
+    --_fg: var(--nx-btn-fg, var(--nx-fg));
+    --_bd: var(--nx-btn-border, transparent);
+    --_bg-hover: var(--nx-btn-bg-hover, var(--nx-border));
+    display: inline-flex; align-items: center; justify-content: center; gap: var(--nx-space-2);
+    min-height: 2.5rem; padding: var(--nx-space-2) var(--nx-space-4);
+    font-size: var(--nx-font-size-sm); font-weight: var(--nx-font-weight-semibold); line-height: 1.2;
+    color: var(--_fg); background: var(--_bg); border: 1px solid var(--_bd); border-radius: var(--nx-radius-md);
+    text-decoration: none; white-space: nowrap; user-select: none; cursor: pointer;
+    transition: background-color var(--nx-duration-fast), border-color var(--nx-duration-fast), color var(--nx-duration-fast), box-shadow var(--nx-duration-fast), transform var(--nx-duration-fast);
+  }
+  .nx-btn:hover { background: var(--_bg-hover); color: var(--_fg); }
+  .nx-btn:active { transform: translateY(1px); }
+  .nx-btn:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--nx-focus-ring); }
+  .nx-btn:disabled, .nx-btn.is-disabled, .nx-btn[aria-disabled="true"] { opacity: 0.55; pointer-events: none; }
+
+  /* solid variants */
+  .nx-btn-primary   { --_bg: var(--nx-primary);   --_fg: var(--nx-on-primary);   --_bg-hover: var(--nx-primary-hover); }
+  .nx-btn-secondary { --_bg: var(--nx-secondary); --_fg: var(--nx-on-secondary); --_bg-hover: var(--nx-secondary-hover); }
+  .nx-btn-success   { --_bg: var(--nx-success);   --_fg: var(--nx-on-success);   --_bg-hover: var(--nx-success-hover); }
+  .nx-btn-danger    { --_bg: var(--nx-danger);    --_fg: var(--nx-on-danger);    --_bg-hover: var(--nx-danger-hover); }
+  .nx-btn-warning   { --_bg: var(--nx-warning);   --_fg: var(--nx-on-warning);   --_bg-hover: var(--nx-warning-hover); }
+  .nx-btn-info      { --_bg: var(--nx-info);      --_fg: var(--nx-on-info);      --_bg-hover: var(--nx-info-hover); }
+
+  /* outline variants */
+  .nx-btn-outline { --_bg: transparent; --_bd: var(--nx-border-strong); --_bg-hover: var(--nx-bg-muted); }
+  .nx-btn-outline-primary { --_bg: transparent; --_fg: var(--nx-primary); --_bd: var(--nx-primary); --_bg-hover: var(--nx-primary-subtle); }
+  .nx-btn-outline-danger  { --_bg: transparent; --_fg: var(--nx-danger);  --_bd: var(--nx-danger);  --_bg-hover: var(--nx-danger-subtle); }
+  .nx-btn-outline-success { --_bg: transparent; --_fg: var(--nx-success); --_bd: var(--nx-success); --_bg-hover: var(--nx-success-subtle); }
+
+  /* soft & ghost & link */
+  .nx-btn-soft  { --_bg: var(--nx-primary-subtle); --_fg: var(--nx-primary-emphasis); --_bg-hover: var(--nx-primary-subtle-hover); }
+  .nx-btn-ghost { --_bg: transparent; --_bg-hover: var(--nx-bg-muted); }
+  .nx-btn-link  { --_bg: transparent; --_fg: var(--nx-link); --_bg-hover: transparent; text-decoration: underline; text-underline-offset: 0.2em; }
+
+  /* sizes & shapes */
+  .nx-btn-xs { min-height: 1.75rem; padding: 0 var(--nx-space-2); font-size: var(--nx-font-size-xs); border-radius: var(--nx-radius-sm); }
+  .nx-btn-sm { min-height: 2rem; padding: var(--nx-space-1) var(--nx-space-3); font-size: var(--nx-font-size-xs); }
+  .nx-btn-lg { min-height: 3rem; padding: var(--nx-space-3) var(--nx-space-6); font-size: var(--nx-font-size-md); border-radius: var(--nx-radius-lg); }
+  .nx-btn-block { display: flex; width: 100%; }
+  .nx-btn-pill { border-radius: var(--nx-radius-full); }
+  .nx-btn-icon { padding: 0; aspect-ratio: 1; min-height: 2.5rem; }
+
+  .nx-btn.is-loading { position: relative; color: transparent !important; pointer-events: none; }
+  .nx-btn.is-loading::after {
+    content: ""; position: absolute; width: 1em; height: 1em; border-radius: 50%;
+    border: 2px solid var(--_fg); border-inline-end-color: transparent; animation: nx-spin 0.7s linear infinite;
+  }
+
+  .nx-btn-group { display: inline-flex; }
+  .nx-btn-group > .nx-btn:not(:first-child) { border-start-start-radius: 0; border-end-start-radius: 0; margin-inline-start: -1px; }
+  .nx-btn-group > .nx-btn:not(:last-child)  { border-start-end-radius: 0; border-end-end-radius: 0; }
+
+  @keyframes nx-spin { to { transform: rotate(360deg); } }
+}
