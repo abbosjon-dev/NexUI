@@ -137,7 +137,7 @@ data class NxThemeColors(
     val infoEmphasis: Color = Color(0xFF0E7090),
     val infoBorder: Color = Color(0xFFA5F0FC),
     val link: Color = Color(0xFF1F4EF0),
-    val linkHover: Color = Color(0xFF183CD8),
+    val linkHover: Color = Color(0xFF183CD8)
 )
 
 val NxLightColors = NxThemeColors()
@@ -195,7 +195,7 @@ val NxDarkColors = NxThemeColors(
     infoEmphasis = Color(0xFF67E3F9),
     infoBorder = Color(0x6606AED4),
     link = Color(0xFF5A8BFF),
-    linkHover = Color(0xFF8EB3FF),
+    linkHover = Color(0xFF8EB3FF)
 )
 
 object NxSpacing {

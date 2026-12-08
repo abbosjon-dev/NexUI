@@ -1,0 +1,8 @@
+name: nexui_tokens_check
+description: Analyzes the generated NexUI Flutter tokens and the Flutter example.
+publish_to: none
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter

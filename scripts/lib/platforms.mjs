@@ -294,7 +294,7 @@ const swiftWeight = (w) => ({ 100: '.ultraLight', 200: '.thin', 300: '.light', 4
 function kotlin(model) {
   const n = nativeModel(model);
   const pkg = 'dev.nexui.tokens';
-  const scheme = (list) => list.map(({ key, c }) => `    val ${camel(key)}: Color = Color(${toArgbHex(c)}),`).join('\n');
+  const scheme = (list) => list.map(({ key, c }) => `    val ${camel(key)}: Color = Color(${toArgbHex(c)})`).join(',\n');
   return {
     'android/compose/NexUITokens.kt': `${banner()}package ${pkg}
 
@@ -315,7 +315,7 @@ ${scheme(n.light)}
 
 val NxLightColors = NxThemeColors()
 val NxDarkColors = NxThemeColors(
-${n.dark.map(({ key, c }) => `    ${camel(key)} = Color(${toArgbHex(c)}),`).join('\n')}
+${n.dark.map(({ key, c }) => `    ${camel(key)} = Color(${toArgbHex(c)})`).join(',\n')}
 )
 
 object NxSpacing {
