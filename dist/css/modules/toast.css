@@ -1,0 +1,29 @@
+/*! NexUI v1.0.0 | MIT License | https://github.com/abbosjon-dev/NexUI */
+@layer nx.reset, nx.base, nx.layout, nx.components, nx.utilities;
+/* NexUI — toast | requires: core | JS: toast */
+@layer nx.components {
+  .nx-toast-container { position: fixed; z-index: var(--nx-z-toast); display: flex; flex-direction: column; gap: var(--nx-space-2); padding: var(--nx-space-4); pointer-events: none; max-width: 100%; }
+  .nx-toast-container.is-top-end    { inset-block-start: 0; inset-inline-end: 0; }
+  .nx-toast-container.is-top-start  { inset-block-start: 0; inset-inline-start: 0; }
+  .nx-toast-container.is-bottom-end { inset-block-end: 0; inset-inline-end: 0; }
+  .nx-toast-container.is-bottom-start { inset-block-end: 0; inset-inline-start: 0; }
+  .nx-toast-container.is-top-center { inset-block-start: 0; inset-inline: 0; align-items: center; }
+  .nx-toast-container.is-bottom-center { inset-block-end: 0; inset-inline: 0; align-items: center; }
+  .nx-toast {
+    pointer-events: auto; display: flex; align-items: flex-start; gap: var(--nx-space-3);
+    width: 22rem; max-width: calc(100vw - 2rem); padding: var(--nx-space-3) var(--nx-space-4);
+    background: var(--nx-surface); color: var(--nx-fg); border: 1px solid var(--nx-border);
+    border-inline-start: 4px solid var(--_c, var(--nx-primary));
+    border-radius: var(--nx-radius-md); box-shadow: var(--nx-shadow-lg);
+    animation: nx-toast-in var(--nx-duration-slow) ease-out;
+  }
+  .nx-toast.is-leaving { animation: nx-toast-out var(--nx-duration-normal) ease-in forwards; }
+  .nx-toast-success { --_c: var(--nx-success); }
+  .nx-toast-danger  { --_c: var(--nx-danger); }
+  .nx-toast-warning { --_c: var(--nx-warning); }
+  .nx-toast-info    { --_c: var(--nx-info); }
+  .nx-toast-body { flex: 1; font-size: var(--nx-font-size-sm); }
+  .nx-toast-title { font-weight: var(--nx-font-weight-semibold); }
+  @keyframes nx-toast-in { from { opacity: 0; transform: translateY(-0.5rem); } }
+  @keyframes nx-toast-out { to { opacity: 0; transform: scale(0.96); } }
+}

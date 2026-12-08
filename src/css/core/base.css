@@ -1,0 +1,35 @@
+/* NexUI — base typography & elements */
+@layer nx.base {
+  :root { color-scheme: light; }
+  :root[data-nx-theme="dark"], .nx-theme-dark { color-scheme: dark; }
+
+  body {
+    font-family: var(--nx-font-family-sans);
+    font-size: var(--nx-font-size-md);
+    color: var(--nx-fg);
+    background-color: var(--nx-bg);
+  }
+  h1, h2, h3, h4, h5, h6 { font-weight: var(--nx-font-weight-bold); line-height: var(--nx-line-height-tight); margin-block-end: var(--nx-space-3); }
+  h1 { font-size: var(--nx-font-size-4xl); }
+  h2 { font-size: var(--nx-font-size-3xl); }
+  h3 { font-size: var(--nx-font-size-2xl); }
+  h4 { font-size: var(--nx-font-size-xl); }
+  h5 { font-size: var(--nx-font-size-lg); }
+  h6 { font-size: var(--nx-font-size-md); }
+  p { margin-block-end: var(--nx-space-4); }
+  a { color: var(--nx-link); text-underline-offset: 0.2em; }
+  a:hover { color: var(--nx-link-hover); }
+  code, kbd, pre, samp { font-family: var(--nx-font-family-mono); font-size: 0.9em; }
+  code { padding: 0.1em 0.35em; border-radius: var(--nx-radius-sm); background: var(--nx-bg-muted); }
+  pre { padding: var(--nx-space-4); border-radius: var(--nx-radius-md); background: var(--nx-bg-muted); overflow: auto; }
+  pre code { padding: 0; background: none; }
+  hr { border: 0; border-block-start: 1px solid var(--nx-border); margin-block: var(--nx-space-6); }
+  small { font-size: var(--nx-font-size-sm); }
+  :focus-visible { outline: 2px solid var(--nx-focus-ring); outline-offset: 2px; }
+  ::selection { background: var(--nx-primary-200); color: var(--nx-gray-900); }
+
+  .nx-visually-hidden, .nx-sr-only {
+    position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important;
+    overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important;
+  }
+}

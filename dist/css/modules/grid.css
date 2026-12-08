@@ -1,0 +1,405 @@
+/*! NexUI v1.0.0 | MIT License | https://github.com/abbosjon-dev/NexUI */
+@layer nx.reset, nx.base, nx.layout, nx.components, nx.utilities;
+/* NexUI — grid system (12-column flex grid + CSS grid helpers)
+ * AUTO-GENERATED from tokens/tokens.json by scripts/build.mjs. Do not edit by hand. */
+
+@layer nx.layout {
+  .nx-row {
+    --nx-gutter-x: var(--nx-space-6); --nx-gutter-y: 0;
+    display: flex; flex-wrap: wrap;
+    margin-inline: calc(var(--nx-gutter-x) * -0.5); margin-block-start: calc(var(--nx-gutter-y) * -1);
+  }
+  .nx-row > * { flex-shrink: 0; width: 100%; max-width: 100%; padding-inline: calc(var(--nx-gutter-x) * 0.5); margin-block-start: var(--nx-gutter-y); }
+  .nx-g-0 { --nx-gutter-x: var(--nx-space-0); --nx-gutter-y: var(--nx-space-0); }
+  .nx-gx-0 { --nx-gutter-x: var(--nx-space-0); }
+  .nx-gy-0 { --nx-gutter-y: var(--nx-space-0); }
+  .nx-g-1 { --nx-gutter-x: var(--nx-space-1); --nx-gutter-y: var(--nx-space-1); }
+  .nx-gx-1 { --nx-gutter-x: var(--nx-space-1); }
+  .nx-gy-1 { --nx-gutter-y: var(--nx-space-1); }
+  .nx-g-2 { --nx-gutter-x: var(--nx-space-2); --nx-gutter-y: var(--nx-space-2); }
+  .nx-gx-2 { --nx-gutter-x: var(--nx-space-2); }
+  .nx-gy-2 { --nx-gutter-y: var(--nx-space-2); }
+  .nx-g-3 { --nx-gutter-x: var(--nx-space-3); --nx-gutter-y: var(--nx-space-3); }
+  .nx-gx-3 { --nx-gutter-x: var(--nx-space-3); }
+  .nx-gy-3 { --nx-gutter-y: var(--nx-space-3); }
+  .nx-g-4 { --nx-gutter-x: var(--nx-space-4); --nx-gutter-y: var(--nx-space-4); }
+  .nx-gx-4 { --nx-gutter-x: var(--nx-space-4); }
+  .nx-gy-4 { --nx-gutter-y: var(--nx-space-4); }
+  .nx-g-5 { --nx-gutter-x: var(--nx-space-5); --nx-gutter-y: var(--nx-space-5); }
+  .nx-gx-5 { --nx-gutter-x: var(--nx-space-5); }
+  .nx-gy-5 { --nx-gutter-y: var(--nx-space-5); }
+  .nx-g-6 { --nx-gutter-x: var(--nx-space-6); --nx-gutter-y: var(--nx-space-6); }
+  .nx-gx-6 { --nx-gutter-x: var(--nx-space-6); }
+  .nx-gy-6 { --nx-gutter-y: var(--nx-space-6); }
+  .nx-g-8 { --nx-gutter-x: var(--nx-space-8); --nx-gutter-y: var(--nx-space-8); }
+  .nx-gx-8 { --nx-gutter-x: var(--nx-space-8); }
+  .nx-gy-8 { --nx-gutter-y: var(--nx-space-8); }
+  .nx-g-10 { --nx-gutter-x: var(--nx-space-10); --nx-gutter-y: var(--nx-space-10); }
+  .nx-gx-10 { --nx-gutter-x: var(--nx-space-10); }
+  .nx-gy-10 { --nx-gutter-y: var(--nx-space-10); }
+  .nx-g-12 { --nx-gutter-x: var(--nx-space-12); --nx-gutter-y: var(--nx-space-12); }
+  .nx-gx-12 { --nx-gutter-x: var(--nx-space-12); }
+  .nx-gy-12 { --nx-gutter-y: var(--nx-space-12); }
+  .nx-g-16 { --nx-gutter-x: var(--nx-space-16); --nx-gutter-y: var(--nx-space-16); }
+  .nx-gx-16 { --nx-gutter-x: var(--nx-space-16); }
+  .nx-gy-16 { --nx-gutter-y: var(--nx-space-16); }
+  .nx-g-20 { --nx-gutter-x: var(--nx-space-20); --nx-gutter-y: var(--nx-space-20); }
+  .nx-gx-20 { --nx-gutter-x: var(--nx-space-20); }
+  .nx-gy-20 { --nx-gutter-y: var(--nx-space-20); }
+  .nx-g-24 { --nx-gutter-x: var(--nx-space-24); --nx-gutter-y: var(--nx-space-24); }
+  .nx-gx-24 { --nx-gutter-x: var(--nx-space-24); }
+  .nx-gy-24 { --nx-gutter-y: var(--nx-space-24); }
+  .nx-grid { display: grid; gap: var(--nx-grid-gap, var(--nx-space-4)); }
+  .nx-col { flex: 1 0 0%; min-width: 0; }
+  .nx-col-auto { flex: 0 0 auto; width: auto; }
+  .nx-col-1 { flex: 0 0 auto; width: 8.333333%; }
+  .nx-col-2 { flex: 0 0 auto; width: 16.666667%; }
+  .nx-col-3 { flex: 0 0 auto; width: 25%; }
+  .nx-col-4 { flex: 0 0 auto; width: 33.333333%; }
+  .nx-col-5 { flex: 0 0 auto; width: 41.666667%; }
+  .nx-col-6 { flex: 0 0 auto; width: 50%; }
+  .nx-col-7 { flex: 0 0 auto; width: 58.333333%; }
+  .nx-col-8 { flex: 0 0 auto; width: 66.666667%; }
+  .nx-col-9 { flex: 0 0 auto; width: 75%; }
+  .nx-col-10 { flex: 0 0 auto; width: 83.333333%; }
+  .nx-col-11 { flex: 0 0 auto; width: 91.666667%; }
+  .nx-col-12 { flex: 0 0 auto; width: 100%; }
+  .nx-offset-0 { margin-inline-start: 0; }
+  .nx-offset-1 { margin-inline-start: 8.333333%; }
+  .nx-offset-2 { margin-inline-start: 16.666667%; }
+  .nx-offset-3 { margin-inline-start: 25%; }
+  .nx-offset-4 { margin-inline-start: 33.333333%; }
+  .nx-offset-5 { margin-inline-start: 41.666667%; }
+  .nx-offset-6 { margin-inline-start: 50%; }
+  .nx-offset-7 { margin-inline-start: 58.333333%; }
+  .nx-offset-8 { margin-inline-start: 66.666667%; }
+  .nx-offset-9 { margin-inline-start: 75%; }
+  .nx-offset-10 { margin-inline-start: 83.333333%; }
+  .nx-offset-11 { margin-inline-start: 91.666667%; }
+  .nx-row-cols-1 > * { flex: 0 0 auto; width: 100%; }
+  .nx-row-cols-2 > * { flex: 0 0 auto; width: 50%; }
+  .nx-row-cols-3 > * { flex: 0 0 auto; width: 33.333333%; }
+  .nx-row-cols-4 > * { flex: 0 0 auto; width: 25%; }
+  .nx-row-cols-5 > * { flex: 0 0 auto; width: 20%; }
+  .nx-row-cols-6 > * { flex: 0 0 auto; width: 16.666667%; }
+  .nx-grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+  .nx-grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nx-grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .nx-grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .nx-grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .nx-grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .nx-grid-cols-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .nx-grid-cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .nx-grid-cols-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+  .nx-grid-cols-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+  .nx-grid-cols-11 { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+  .nx-grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .nx-col-span-1 { grid-column: span 1 / span 1; }
+  .nx-col-span-2 { grid-column: span 2 / span 2; }
+  .nx-col-span-3 { grid-column: span 3 / span 3; }
+  .nx-col-span-4 { grid-column: span 4 / span 4; }
+  .nx-col-span-5 { grid-column: span 5 / span 5; }
+  .nx-col-span-6 { grid-column: span 6 / span 6; }
+  .nx-col-span-7 { grid-column: span 7 / span 7; }
+  .nx-col-span-8 { grid-column: span 8 / span 8; }
+  .nx-col-span-9 { grid-column: span 9 / span 9; }
+  .nx-col-span-10 { grid-column: span 10 / span 10; }
+  .nx-col-span-11 { grid-column: span 11 / span 11; }
+  .nx-col-span-12 { grid-column: span 12 / span 12; }
+  .nx-col-span-full { grid-column: 1 / -1; }
+  @media (min-width: 576px) {
+    .nx-col-sm { flex: 1 0 0%; min-width: 0; }
+    .nx-col-sm-auto { flex: 0 0 auto; width: auto; }
+    .nx-col-sm-1 { flex: 0 0 auto; width: 8.333333%; }
+    .nx-col-sm-2 { flex: 0 0 auto; width: 16.666667%; }
+    .nx-col-sm-3 { flex: 0 0 auto; width: 25%; }
+    .nx-col-sm-4 { flex: 0 0 auto; width: 33.333333%; }
+    .nx-col-sm-5 { flex: 0 0 auto; width: 41.666667%; }
+    .nx-col-sm-6 { flex: 0 0 auto; width: 50%; }
+    .nx-col-sm-7 { flex: 0 0 auto; width: 58.333333%; }
+    .nx-col-sm-8 { flex: 0 0 auto; width: 66.666667%; }
+    .nx-col-sm-9 { flex: 0 0 auto; width: 75%; }
+    .nx-col-sm-10 { flex: 0 0 auto; width: 83.333333%; }
+    .nx-col-sm-11 { flex: 0 0 auto; width: 91.666667%; }
+    .nx-col-sm-12 { flex: 0 0 auto; width: 100%; }
+    .nx-offset-sm-0 { margin-inline-start: 0; }
+    .nx-offset-sm-1 { margin-inline-start: 8.333333%; }
+    .nx-offset-sm-2 { margin-inline-start: 16.666667%; }
+    .nx-offset-sm-3 { margin-inline-start: 25%; }
+    .nx-offset-sm-4 { margin-inline-start: 33.333333%; }
+    .nx-offset-sm-5 { margin-inline-start: 41.666667%; }
+    .nx-offset-sm-6 { margin-inline-start: 50%; }
+    .nx-offset-sm-7 { margin-inline-start: 58.333333%; }
+    .nx-offset-sm-8 { margin-inline-start: 66.666667%; }
+    .nx-offset-sm-9 { margin-inline-start: 75%; }
+    .nx-offset-sm-10 { margin-inline-start: 83.333333%; }
+    .nx-offset-sm-11 { margin-inline-start: 91.666667%; }
+    .nx-row-cols-sm-1 > * { flex: 0 0 auto; width: 100%; }
+    .nx-row-cols-sm-2 > * { flex: 0 0 auto; width: 50%; }
+    .nx-row-cols-sm-3 > * { flex: 0 0 auto; width: 33.333333%; }
+    .nx-row-cols-sm-4 > * { flex: 0 0 auto; width: 25%; }
+    .nx-row-cols-sm-5 > * { flex: 0 0 auto; width: 20%; }
+    .nx-row-cols-sm-6 > * { flex: 0 0 auto; width: 16.666667%; }
+    .nx-grid-cols-sm-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-11 { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+    .nx-grid-cols-sm-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .nx-col-span-sm-1 { grid-column: span 1 / span 1; }
+    .nx-col-span-sm-2 { grid-column: span 2 / span 2; }
+    .nx-col-span-sm-3 { grid-column: span 3 / span 3; }
+    .nx-col-span-sm-4 { grid-column: span 4 / span 4; }
+    .nx-col-span-sm-5 { grid-column: span 5 / span 5; }
+    .nx-col-span-sm-6 { grid-column: span 6 / span 6; }
+    .nx-col-span-sm-7 { grid-column: span 7 / span 7; }
+    .nx-col-span-sm-8 { grid-column: span 8 / span 8; }
+    .nx-col-span-sm-9 { grid-column: span 9 / span 9; }
+    .nx-col-span-sm-10 { grid-column: span 10 / span 10; }
+    .nx-col-span-sm-11 { grid-column: span 11 / span 11; }
+    .nx-col-span-sm-12 { grid-column: span 12 / span 12; }
+    .nx-col-span-sm-full { grid-column: 1 / -1; }
+  }
+  @media (min-width: 768px) {
+    .nx-col-md { flex: 1 0 0%; min-width: 0; }
+    .nx-col-md-auto { flex: 0 0 auto; width: auto; }
+    .nx-col-md-1 { flex: 0 0 auto; width: 8.333333%; }
+    .nx-col-md-2 { flex: 0 0 auto; width: 16.666667%; }
+    .nx-col-md-3 { flex: 0 0 auto; width: 25%; }
+    .nx-col-md-4 { flex: 0 0 auto; width: 33.333333%; }
+    .nx-col-md-5 { flex: 0 0 auto; width: 41.666667%; }
+    .nx-col-md-6 { flex: 0 0 auto; width: 50%; }
+    .nx-col-md-7 { flex: 0 0 auto; width: 58.333333%; }
+    .nx-col-md-8 { flex: 0 0 auto; width: 66.666667%; }
+    .nx-col-md-9 { flex: 0 0 auto; width: 75%; }
+    .nx-col-md-10 { flex: 0 0 auto; width: 83.333333%; }
+    .nx-col-md-11 { flex: 0 0 auto; width: 91.666667%; }
+    .nx-col-md-12 { flex: 0 0 auto; width: 100%; }
+    .nx-offset-md-0 { margin-inline-start: 0; }
+    .nx-offset-md-1 { margin-inline-start: 8.333333%; }
+    .nx-offset-md-2 { margin-inline-start: 16.666667%; }
+    .nx-offset-md-3 { margin-inline-start: 25%; }
+    .nx-offset-md-4 { margin-inline-start: 33.333333%; }
+    .nx-offset-md-5 { margin-inline-start: 41.666667%; }
+    .nx-offset-md-6 { margin-inline-start: 50%; }
+    .nx-offset-md-7 { margin-inline-start: 58.333333%; }
+    .nx-offset-md-8 { margin-inline-start: 66.666667%; }
+    .nx-offset-md-9 { margin-inline-start: 75%; }
+    .nx-offset-md-10 { margin-inline-start: 83.333333%; }
+    .nx-offset-md-11 { margin-inline-start: 91.666667%; }
+    .nx-row-cols-md-1 > * { flex: 0 0 auto; width: 100%; }
+    .nx-row-cols-md-2 > * { flex: 0 0 auto; width: 50%; }
+    .nx-row-cols-md-3 > * { flex: 0 0 auto; width: 33.333333%; }
+    .nx-row-cols-md-4 > * { flex: 0 0 auto; width: 25%; }
+    .nx-row-cols-md-5 > * { flex: 0 0 auto; width: 20%; }
+    .nx-row-cols-md-6 > * { flex: 0 0 auto; width: 16.666667%; }
+    .nx-grid-cols-md-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .nx-grid-cols-md-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nx-grid-cols-md-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .nx-grid-cols-md-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .nx-grid-cols-md-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .nx-grid-cols-md-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .nx-grid-cols-md-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+    .nx-grid-cols-md-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+    .nx-grid-cols-md-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+    .nx-grid-cols-md-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    .nx-grid-cols-md-11 { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+    .nx-grid-cols-md-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .nx-col-span-md-1 { grid-column: span 1 / span 1; }
+    .nx-col-span-md-2 { grid-column: span 2 / span 2; }
+    .nx-col-span-md-3 { grid-column: span 3 / span 3; }
+    .nx-col-span-md-4 { grid-column: span 4 / span 4; }
+    .nx-col-span-md-5 { grid-column: span 5 / span 5; }
+    .nx-col-span-md-6 { grid-column: span 6 / span 6; }
+    .nx-col-span-md-7 { grid-column: span 7 / span 7; }
+    .nx-col-span-md-8 { grid-column: span 8 / span 8; }
+    .nx-col-span-md-9 { grid-column: span 9 / span 9; }
+    .nx-col-span-md-10 { grid-column: span 10 / span 10; }
+    .nx-col-span-md-11 { grid-column: span 11 / span 11; }
+    .nx-col-span-md-12 { grid-column: span 12 / span 12; }
+    .nx-col-span-md-full { grid-column: 1 / -1; }
+  }
+  @media (min-width: 992px) {
+    .nx-col-lg { flex: 1 0 0%; min-width: 0; }
+    .nx-col-lg-auto { flex: 0 0 auto; width: auto; }
+    .nx-col-lg-1 { flex: 0 0 auto; width: 8.333333%; }
+    .nx-col-lg-2 { flex: 0 0 auto; width: 16.666667%; }
+    .nx-col-lg-3 { flex: 0 0 auto; width: 25%; }
+    .nx-col-lg-4 { flex: 0 0 auto; width: 33.333333%; }
+    .nx-col-lg-5 { flex: 0 0 auto; width: 41.666667%; }
+    .nx-col-lg-6 { flex: 0 0 auto; width: 50%; }
+    .nx-col-lg-7 { flex: 0 0 auto; width: 58.333333%; }
+    .nx-col-lg-8 { flex: 0 0 auto; width: 66.666667%; }
+    .nx-col-lg-9 { flex: 0 0 auto; width: 75%; }
+    .nx-col-lg-10 { flex: 0 0 auto; width: 83.333333%; }
+    .nx-col-lg-11 { flex: 0 0 auto; width: 91.666667%; }
+    .nx-col-lg-12 { flex: 0 0 auto; width: 100%; }
+    .nx-offset-lg-0 { margin-inline-start: 0; }
+    .nx-offset-lg-1 { margin-inline-start: 8.333333%; }
+    .nx-offset-lg-2 { margin-inline-start: 16.666667%; }
+    .nx-offset-lg-3 { margin-inline-start: 25%; }
+    .nx-offset-lg-4 { margin-inline-start: 33.333333%; }
+    .nx-offset-lg-5 { margin-inline-start: 41.666667%; }
+    .nx-offset-lg-6 { margin-inline-start: 50%; }
+    .nx-offset-lg-7 { margin-inline-start: 58.333333%; }
+    .nx-offset-lg-8 { margin-inline-start: 66.666667%; }
+    .nx-offset-lg-9 { margin-inline-start: 75%; }
+    .nx-offset-lg-10 { margin-inline-start: 83.333333%; }
+    .nx-offset-lg-11 { margin-inline-start: 91.666667%; }
+    .nx-row-cols-lg-1 > * { flex: 0 0 auto; width: 100%; }
+    .nx-row-cols-lg-2 > * { flex: 0 0 auto; width: 50%; }
+    .nx-row-cols-lg-3 > * { flex: 0 0 auto; width: 33.333333%; }
+    .nx-row-cols-lg-4 > * { flex: 0 0 auto; width: 25%; }
+    .nx-row-cols-lg-5 > * { flex: 0 0 auto; width: 20%; }
+    .nx-row-cols-lg-6 > * { flex: 0 0 auto; width: 16.666667%; }
+    .nx-grid-cols-lg-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-11 { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+    .nx-grid-cols-lg-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .nx-col-span-lg-1 { grid-column: span 1 / span 1; }
+    .nx-col-span-lg-2 { grid-column: span 2 / span 2; }
+    .nx-col-span-lg-3 { grid-column: span 3 / span 3; }
+    .nx-col-span-lg-4 { grid-column: span 4 / span 4; }
+    .nx-col-span-lg-5 { grid-column: span 5 / span 5; }
+    .nx-col-span-lg-6 { grid-column: span 6 / span 6; }
+    .nx-col-span-lg-7 { grid-column: span 7 / span 7; }
+    .nx-col-span-lg-8 { grid-column: span 8 / span 8; }
+    .nx-col-span-lg-9 { grid-column: span 9 / span 9; }
+    .nx-col-span-lg-10 { grid-column: span 10 / span 10; }
+    .nx-col-span-lg-11 { grid-column: span 11 / span 11; }
+    .nx-col-span-lg-12 { grid-column: span 12 / span 12; }
+    .nx-col-span-lg-full { grid-column: 1 / -1; }
+  }
+  @media (min-width: 1200px) {
+    .nx-col-xl { flex: 1 0 0%; min-width: 0; }
+    .nx-col-xl-auto { flex: 0 0 auto; width: auto; }
+    .nx-col-xl-1 { flex: 0 0 auto; width: 8.333333%; }
+    .nx-col-xl-2 { flex: 0 0 auto; width: 16.666667%; }
+    .nx-col-xl-3 { flex: 0 0 auto; width: 25%; }
+    .nx-col-xl-4 { flex: 0 0 auto; width: 33.333333%; }
+    .nx-col-xl-5 { flex: 0 0 auto; width: 41.666667%; }
+    .nx-col-xl-6 { flex: 0 0 auto; width: 50%; }
+    .nx-col-xl-7 { flex: 0 0 auto; width: 58.333333%; }
+    .nx-col-xl-8 { flex: 0 0 auto; width: 66.666667%; }
+    .nx-col-xl-9 { flex: 0 0 auto; width: 75%; }
+    .nx-col-xl-10 { flex: 0 0 auto; width: 83.333333%; }
+    .nx-col-xl-11 { flex: 0 0 auto; width: 91.666667%; }
+    .nx-col-xl-12 { flex: 0 0 auto; width: 100%; }
+    .nx-offset-xl-0 { margin-inline-start: 0; }
+    .nx-offset-xl-1 { margin-inline-start: 8.333333%; }
+    .nx-offset-xl-2 { margin-inline-start: 16.666667%; }
+    .nx-offset-xl-3 { margin-inline-start: 25%; }
+    .nx-offset-xl-4 { margin-inline-start: 33.333333%; }
+    .nx-offset-xl-5 { margin-inline-start: 41.666667%; }
+    .nx-offset-xl-6 { margin-inline-start: 50%; }
+    .nx-offset-xl-7 { margin-inline-start: 58.333333%; }
+    .nx-offset-xl-8 { margin-inline-start: 66.666667%; }
+    .nx-offset-xl-9 { margin-inline-start: 75%; }
+    .nx-offset-xl-10 { margin-inline-start: 83.333333%; }
+    .nx-offset-xl-11 { margin-inline-start: 91.666667%; }
+    .nx-row-cols-xl-1 > * { flex: 0 0 auto; width: 100%; }
+    .nx-row-cols-xl-2 > * { flex: 0 0 auto; width: 50%; }
+    .nx-row-cols-xl-3 > * { flex: 0 0 auto; width: 33.333333%; }
+    .nx-row-cols-xl-4 > * { flex: 0 0 auto; width: 25%; }
+    .nx-row-cols-xl-5 > * { flex: 0 0 auto; width: 20%; }
+    .nx-row-cols-xl-6 > * { flex: 0 0 auto; width: 16.666667%; }
+    .nx-grid-cols-xl-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-11 { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+    .nx-grid-cols-xl-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .nx-col-span-xl-1 { grid-column: span 1 / span 1; }
+    .nx-col-span-xl-2 { grid-column: span 2 / span 2; }
+    .nx-col-span-xl-3 { grid-column: span 3 / span 3; }
+    .nx-col-span-xl-4 { grid-column: span 4 / span 4; }
+    .nx-col-span-xl-5 { grid-column: span 5 / span 5; }
+    .nx-col-span-xl-6 { grid-column: span 6 / span 6; }
+    .nx-col-span-xl-7 { grid-column: span 7 / span 7; }
+    .nx-col-span-xl-8 { grid-column: span 8 / span 8; }
+    .nx-col-span-xl-9 { grid-column: span 9 / span 9; }
+    .nx-col-span-xl-10 { grid-column: span 10 / span 10; }
+    .nx-col-span-xl-11 { grid-column: span 11 / span 11; }
+    .nx-col-span-xl-12 { grid-column: span 12 / span 12; }
+    .nx-col-span-xl-full { grid-column: 1 / -1; }
+  }
+  @media (min-width: 1400px) {
+    .nx-col-2xl { flex: 1 0 0%; min-width: 0; }
+    .nx-col-2xl-auto { flex: 0 0 auto; width: auto; }
+    .nx-col-2xl-1 { flex: 0 0 auto; width: 8.333333%; }
+    .nx-col-2xl-2 { flex: 0 0 auto; width: 16.666667%; }
+    .nx-col-2xl-3 { flex: 0 0 auto; width: 25%; }
+    .nx-col-2xl-4 { flex: 0 0 auto; width: 33.333333%; }
+    .nx-col-2xl-5 { flex: 0 0 auto; width: 41.666667%; }
+    .nx-col-2xl-6 { flex: 0 0 auto; width: 50%; }
+    .nx-col-2xl-7 { flex: 0 0 auto; width: 58.333333%; }
+    .nx-col-2xl-8 { flex: 0 0 auto; width: 66.666667%; }
+    .nx-col-2xl-9 { flex: 0 0 auto; width: 75%; }
+    .nx-col-2xl-10 { flex: 0 0 auto; width: 83.333333%; }
+    .nx-col-2xl-11 { flex: 0 0 auto; width: 91.666667%; }
+    .nx-col-2xl-12 { flex: 0 0 auto; width: 100%; }
+    .nx-offset-2xl-0 { margin-inline-start: 0; }
+    .nx-offset-2xl-1 { margin-inline-start: 8.333333%; }
+    .nx-offset-2xl-2 { margin-inline-start: 16.666667%; }
+    .nx-offset-2xl-3 { margin-inline-start: 25%; }
+    .nx-offset-2xl-4 { margin-inline-start: 33.333333%; }
+    .nx-offset-2xl-5 { margin-inline-start: 41.666667%; }
+    .nx-offset-2xl-6 { margin-inline-start: 50%; }
+    .nx-offset-2xl-7 { margin-inline-start: 58.333333%; }
+    .nx-offset-2xl-8 { margin-inline-start: 66.666667%; }
+    .nx-offset-2xl-9 { margin-inline-start: 75%; }
+    .nx-offset-2xl-10 { margin-inline-start: 83.333333%; }
+    .nx-offset-2xl-11 { margin-inline-start: 91.666667%; }
+    .nx-row-cols-2xl-1 > * { flex: 0 0 auto; width: 100%; }
+    .nx-row-cols-2xl-2 > * { flex: 0 0 auto; width: 50%; }
+    .nx-row-cols-2xl-3 > * { flex: 0 0 auto; width: 33.333333%; }
+    .nx-row-cols-2xl-4 > * { flex: 0 0 auto; width: 25%; }
+    .nx-row-cols-2xl-5 > * { flex: 0 0 auto; width: 20%; }
+    .nx-row-cols-2xl-6 > * { flex: 0 0 auto; width: 16.666667%; }
+    .nx-grid-cols-2xl-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-11 { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+    .nx-grid-cols-2xl-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .nx-col-span-2xl-1 { grid-column: span 1 / span 1; }
+    .nx-col-span-2xl-2 { grid-column: span 2 / span 2; }
+    .nx-col-span-2xl-3 { grid-column: span 3 / span 3; }
+    .nx-col-span-2xl-4 { grid-column: span 4 / span 4; }
+    .nx-col-span-2xl-5 { grid-column: span 5 / span 5; }
+    .nx-col-span-2xl-6 { grid-column: span 6 / span 6; }
+    .nx-col-span-2xl-7 { grid-column: span 7 / span 7; }
+    .nx-col-span-2xl-8 { grid-column: span 8 / span 8; }
+    .nx-col-span-2xl-9 { grid-column: span 9 / span 9; }
+    .nx-col-span-2xl-10 { grid-column: span 10 / span 10; }
+    .nx-col-span-2xl-11 { grid-column: span 11 / span 11; }
+    .nx-col-span-2xl-12 { grid-column: span 12 / span 12; }
+    .nx-col-span-2xl-full { grid-column: 1 / -1; }
+  }
+}

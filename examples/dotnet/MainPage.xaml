@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- .NET MAUI. App.xaml: <ResourceDictionary.MergedDictionaries><ResourceDictionary Source="Resources/NexUI.Light.xaml" /></ResourceDictionary.MergedDictionaries>
+     WPF / WinUI / Avalonia uchun dist/tokens/dotnet/NexUI.Light.xaml dan foydalaning; C# da: NexUI.Tokens.NxSpacing.S4 -->
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App.MainPage"
+             BackgroundColor="{StaticResource NxBgColor}">
+  <VerticalStackLayout Padding="24" Spacing="{StaticResource NxSpace4}">
+    <Label Text="Salom, NexUI!" FontSize="{StaticResource NxFontSize2xl}" FontAttributes="Bold" TextColor="{StaticResource NxFgColor}" />
+    <Button Text="Davom etish" BackgroundColor="{StaticResource NxPrimaryColor}" TextColor="{StaticResource NxOnPrimaryColor}" CornerRadius="8" />
+  </VerticalStackLayout>
+</ContentPage>

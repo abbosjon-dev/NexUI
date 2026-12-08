@@ -1,0 +1,57 @@
+/* NexUI — forms | requires: core */
+@layer nx.components {
+  .nx-field { display: flex; flex-direction: column; gap: var(--nx-space-1); margin-block-end: var(--nx-space-4); }
+  .nx-label { font-size: var(--nx-font-size-sm); font-weight: var(--nx-font-weight-medium); color: var(--nx-fg); }
+  .nx-label.is-required::after { content: " *"; color: var(--nx-danger); }
+  .nx-help { font-size: var(--nx-font-size-xs); color: var(--nx-fg-muted); }
+  .nx-error-text { font-size: var(--nx-font-size-xs); color: var(--nx-danger); }
+
+  .nx-input, .nx-select, .nx-textarea {
+    display: block; width: 100%; min-height: 2.5rem;
+    padding: var(--nx-space-2) var(--nx-space-3);
+    font-size: var(--nx-font-size-sm); color: var(--nx-fg);
+    background: var(--nx-surface); border: 1px solid var(--nx-border-strong); border-radius: var(--nx-radius-md);
+    transition: border-color var(--nx-duration-fast), box-shadow var(--nx-duration-fast);
+  }
+  .nx-input::placeholder, .nx-textarea::placeholder { color: var(--nx-fg-muted); opacity: 1; }
+  .nx-input:focus, .nx-select:focus, .nx-textarea:focus { outline: none; border-color: var(--nx-primary); box-shadow: 0 0 0 3px var(--nx-focus-ring); }
+  .nx-input:disabled, .nx-select:disabled, .nx-textarea:disabled { background: var(--nx-bg-muted); opacity: 0.7; cursor: not-allowed; }
+  .nx-input.is-invalid, .nx-select.is-invalid, .nx-textarea.is-invalid,
+  .nx-input[aria-invalid="true"], .nx-textarea[aria-invalid="true"] { border-color: var(--nx-danger); }
+  .nx-input.is-valid { border-color: var(--nx-success); }
+  .nx-textarea { min-height: 6rem; resize: vertical; }
+  .nx-input-sm { min-height: 2rem; padding-block: var(--nx-space-1); font-size: var(--nx-font-size-xs); }
+  .nx-input-lg { min-height: 3rem; font-size: var(--nx-font-size-md); }
+
+  .nx-select {
+    appearance: none; padding-inline-end: 2.25rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23667085' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 0.75rem center; background-size: 1rem;
+  }
+  [dir="rtl"] .nx-select { background-position: left 0.75rem center; }
+
+  .nx-input-group { display: flex; align-items: stretch; }
+  .nx-input-group > .nx-input { flex: 1 1 auto; min-width: 0; }
+  .nx-input-group > :not(:first-child) { border-start-start-radius: 0; border-end-start-radius: 0; margin-inline-start: -1px; }
+  .nx-input-group > :not(:last-child)  { border-start-end-radius: 0; border-end-end-radius: 0; }
+  .nx-input-addon { display: flex; align-items: center; padding-inline: var(--nx-space-3); font-size: var(--nx-font-size-sm); color: var(--nx-fg-muted); background: var(--nx-bg-muted); border: 1px solid var(--nx-border-strong); border-radius: var(--nx-radius-md); }
+
+  .nx-check { display: inline-flex; align-items: center; gap: var(--nx-space-2); cursor: pointer; font-size: var(--nx-font-size-sm); }
+  .nx-check input[type="checkbox"], .nx-check input[type="radio"] { width: 1.1rem; height: 1.1rem; accent-color: var(--nx-primary); cursor: pointer; }
+
+  .nx-switch { display: inline-flex; align-items: center; gap: var(--nx-space-2); cursor: pointer; font-size: var(--nx-font-size-sm); }
+  .nx-switch input {
+    appearance: none; position: relative; width: 2.5rem; height: 1.4rem; border-radius: var(--nx-radius-full);
+    background: var(--nx-border-strong); cursor: pointer; transition: background var(--nx-duration-normal);
+  }
+  .nx-switch input::before {
+    content: ""; position: absolute; inset-block-start: 0.2rem; inset-inline-start: 0.2rem; width: 1rem; height: 1rem;
+    border-radius: 50%; background: #fff; box-shadow: var(--nx-shadow-sm); transition: transform var(--nx-duration-normal);
+  }
+  .nx-switch input:checked { background: var(--nx-primary); }
+  .nx-switch input:checked::before { transform: translateX(1.1rem); }
+  [dir="rtl"] .nx-switch input:checked::before { transform: translateX(-1.1rem); }
+  .nx-switch input:focus-visible { outline: 2px solid var(--nx-focus-ring); outline-offset: 2px; }
+
+  .nx-range { width: 100%; accent-color: var(--nx-primary); }
+}

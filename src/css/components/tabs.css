@@ -1,0 +1,17 @@
+/* NexUI — tabs | requires: core | JS: tabs */
+@layer nx.components {
+  .nx-tabs { display: flex; gap: var(--nx-space-1); border-block-end: 1px solid var(--nx-border); overflow-x: auto; scrollbar-width: none; }
+  .nx-tab {
+    position: relative; padding: var(--nx-space-2) var(--nx-space-4); white-space: nowrap;
+    font-size: var(--nx-font-size-sm); font-weight: var(--nx-font-weight-medium); color: var(--nx-fg-muted);
+    border-block-end: 2px solid transparent; margin-block-end: -1px;
+  }
+  .nx-tab:hover { color: var(--nx-fg); }
+  .nx-tab.is-active, .nx-tab[aria-selected="true"] { color: var(--nx-primary); border-block-end-color: var(--nx-primary); }
+  .nx-tab-panel { padding-block: var(--nx-space-4); }
+  .nx-tab-panel:not(.is-active) { display: none; }
+  /* pill style */
+  .nx-tabs-pills { border: 0; padding: var(--nx-space-1); background: var(--nx-bg-muted); border-radius: var(--nx-radius-md); display: inline-flex; }
+  .nx-tabs-pills .nx-tab { border: 0; margin: 0; border-radius: var(--nx-radius-sm); }
+  .nx-tabs-pills .nx-tab.is-active, .nx-tabs-pills .nx-tab[aria-selected="true"] { background: var(--nx-surface); color: var(--nx-fg); box-shadow: var(--nx-shadow-sm); }
+}

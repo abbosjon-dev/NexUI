@@ -1,0 +1,85 @@
+{
+  "name": "nexui",
+  "version": "1.0.0",
+  "description": "NexUI \u2014 universal, token-driven UI toolkit. Bootstrap-style CSS for the web plus design tokens for Flutter, SwiftUI, Jetpack Compose, .NET MAUI/WPF, React Native, Python, Go, Rust, PHP, Java and more. Pick only what you need.",
+  "keywords": [
+    "css",
+    "ui",
+    "framework",
+    "design-tokens",
+    "design-system",
+    "bootstrap-alternative",
+    "flutter",
+    "swiftui",
+    "jetpack-compose",
+    "react-native",
+    "maui",
+    "wpf",
+    "tailwind",
+    "i18n",
+    "rtl",
+    "dark-mode"
+  ],
+  "license": "MIT",
+  "author": "Abbosjon Siddikov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abbosjon-dev/NexUI.git"
+  },
+  "homepage": "https://github.com/abbosjon-dev/NexUI#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "nexui": "bin/nexui.mjs"
+  },
+  "main": "dist/js/nexui.js",
+  "module": "dist/js/esm/index.js",
+  "types": "dist/js/esm/index.d.ts",
+  "style": "dist/css/nexui.css",
+  "sideEffects": [
+    "*.css",
+    "dist/js/nexui.js",
+    "dist/js/nexui.min.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/js/esm/index.d.ts",
+      "import": "./dist/js/esm/index.js",
+      "require": "./dist/js/nexui.js"
+    },
+    "./js": {
+      "types": "./dist/js/esm/index.d.ts",
+      "import": "./dist/js/esm/index.js"
+    },
+    "./js/*": "./dist/js/esm/*",
+    "./css": "./dist/css/nexui.css",
+    "./css/*": "./dist/css/*",
+    "./src/*": "./src/*",
+    "./tokens": {
+      "types": "./dist/tokens/js/tokens.d.ts",
+      "import": "./dist/tokens/js/tokens.mjs",
+      "require": "./dist/tokens/js/tokens.cjs"
+    },
+    "./tokens/*": "./dist/tokens/*",
+    "./i18n/*": "./dist/i18n/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "tokens",
+    "bin",
+    "scripts",
+    "README.md",
+    "LICENSE",
+    "nexui.config.schema.json"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "docs": "node scripts/build.mjs && node scripts/serve.mjs",
+    "test:e2e": "node test/browser.e2e.cjs"
+  }
+}

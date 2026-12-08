@@ -1,0 +1,29 @@
+/* NexUI — utilities: effects
+ * AUTO-GENERATED from tokens/tokens.json by scripts/build.mjs. Do not edit by hand. */
+@layer nx.utilities {
+  .nx-shadow-sm { box-shadow: var(--nx-shadow-sm); }
+  .nx-shadow-md { box-shadow: var(--nx-shadow-md); }
+  .nx-shadow-lg { box-shadow: var(--nx-shadow-lg); }
+  .nx-shadow-xl { box-shadow: var(--nx-shadow-xl); }
+  .nx-shadow-none { box-shadow: none; }
+  .nx-opacity-0 { opacity: 0; }
+  .nx-opacity-25 { opacity: 0.25; }
+  .nx-opacity-50 { opacity: 0.5; }
+  .nx-opacity-75 { opacity: 0.75; }
+  .nx-opacity-100 { opacity: 1; }
+  .nx-overflow-hidden { overflow: hidden; }
+  .nx-overflow-auto { overflow: auto; }
+  .nx-overflow-scroll { overflow: scroll; }
+  .nx-overflow-visible { overflow: visible; }
+  .nx-overflow-x-auto { overflow-x: auto; }
+  .nx-overflow-y-auto { overflow-y: auto; }
+  .nx-cursor-pointer { cursor: pointer; }
+  .nx-cursor-default { cursor: default; }
+  .nx-cursor-not-allowed { cursor: not-allowed; }
+  .nx-select-none { user-select: none; }
+  .nx-select-all { user-select: all; }
+  .nx-pointer-events-none { pointer-events: none; }
+  .nx-transition { transition: all var(--nx-duration-normal) ease; }
+  .nx-invisible { visibility: hidden; }
+  .nx-visible { visibility: visible; }
+}

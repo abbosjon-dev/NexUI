@@ -1,0 +1,75 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run build
+      - name: dist/ and generated sources must be committed
+        run: git diff --exit-code -- dist src
+      - run: npm test
+      - name: Browser tests
+        run: npx --yes playwright@1 install --with-deps chromium && npm i --no-save playwright@1 && npm run test:e2e
+
+  # Compile the generated design tokens with each language's real toolchain.
+  tokens-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: stable }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - uses: fwilhe2/setup-kotlin@main
+      - name: Go
+        run: cd dist/tokens/go/nexui && go mod init nexui && go vet ./...
+      - name: Rust
+        run: rustc --crate-type lib --edition 2021 dist/tokens/rust/nexui_tokens.rs -o "$RUNNER_TEMP/nx.rlib"
+      - name: Java
+        run: javac -d "$RUNNER_TEMP/java" dist/tokens/java/dev/nexui/NxTokens.java
+      - name: Python
+        run: python3 -c "import sys; sys.path.insert(0, 'dist/tokens/python'); import nexui_tokens as nx; assert nx.Spacing.S4 == 16; nx.qss(True)"
+      - name: PHP
+        run: php -r '$t = require "dist/tokens/php/nexui-tokens.php"; exit($t["color"]["primary"]["500"] ? 0 : 1);'
+      - name: Ruby
+        run: ruby -e 'require "./dist/tokens/ruby/nexui_tokens.rb"; exit(NexUI::LIGHT[:primary] ? 0 : 1)'
+      - name: C# (.NET 8)
+        run: dotnet build test/fixtures/dotnet -nologo
+      - name: Kotlin (Compose signatures stubbed)
+        run: |
+          kotlinc test/fixtures/kotlin/*.kt dist/tokens/android/compose/NexUITokens.kt -include-runtime -d "$RUNNER_TEMP/kt.jar"
+          java -jar "$RUNNER_TEMP/kt.jar"
+
+  tokens-flutter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable }
+      - name: flutter analyze (tokens + example)
+        working-directory: test/fixtures/flutter
+        run: |
+          mkdir -p lib/theme/tokens/flutter
+          cp ../../../dist/tokens/flutter/nexui_tokens.dart lib/theme/tokens/flutter/
+          cp ../../../examples/flutter/main.dart lib/main.dart
+          flutter pub get
+          flutter analyze --fatal-infos
+
+  tokens-swift:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: swiftc -typecheck (iOS + macOS)
+        run: |
+          swiftc -typecheck dist/tokens/swift/NexUITokens.swift test/fixtures/swift/Use.swift
+          swiftc -typecheck -sdk "$(xcrun --sdk iphonesimulator --show-sdk-path)" -target arm64-apple-ios17.0-simulator dist/tokens/swift/NexUITokens.swift test/fixtures/swift/Use.swift

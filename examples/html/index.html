@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uz" data-nx-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NexUI — oddiy HTML</title>
+  <!-- CDN (GitHub orqali jsDelivr) yoki lokal fayl: ../../dist/css/nexui.min.css -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/abbosjon-dev/NexUI@main/dist/css/nexui.min.css">
+</head>
+<body>
+  <div class="nx-container nx-py-8">
+    <div class="nx-card nx-card-body nx-stack">
+      <h1 class="nx-text-3xl nx-m-0">Salom, NexUI!</h1>
+      <p class="nx-text-muted nx-m-0" data-nx-i18n="loading"></p>
+      <div class="nx-cluster">
+        <button class="nx-btn nx-btn-primary" onclick="NexUI.toast.success('Ishladi!')">Toast</button>
+        <button class="nx-btn nx-btn-outline" data-nx-theme-toggle>Dark / Light</button>
+        <button class="nx-btn nx-btn-ghost" data-nx-locale="ru">Русский</button>
+        <button class="nx-btn nx-btn-ghost" data-nx-locale="ar">العربية</button>
+      </div>
+    </div>
+  </div>
+  <!-- data-nx-locale="uz" — boshlang'ich til; data-nx-auto-init="false" — avtomatik init'ni o'chirish -->
+  <script src="https://cdn.jsdelivr.net/gh/abbosjon-dev/NexUI@main/dist/js/nexui.min.js" data-nx-locale="uz"></script>
+</body>
+</html>

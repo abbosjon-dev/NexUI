@@ -1,0 +1,18 @@
+/* NexUI — avatar | requires: core */
+@layer nx.components {
+  .nx-avatar {
+    --_s: var(--nx-avatar-size, 2.5rem);
+    position: relative; display: inline-grid; place-items: center; flex-shrink: 0;
+    width: var(--_s); height: var(--_s); border-radius: 50%; overflow: hidden;
+    background: var(--nx-primary-subtle); color: var(--nx-primary-emphasis);
+    font-size: calc(var(--_s) * 0.4); font-weight: var(--nx-font-weight-semibold); text-transform: uppercase;
+  }
+  .nx-avatar > img { width: 100%; height: 100%; object-fit: cover; }
+  .nx-avatar-sm { --nx-avatar-size: 2rem; }
+  .nx-avatar-lg { --nx-avatar-size: 3.5rem; }
+  .nx-avatar-xl { --nx-avatar-size: 5rem; }
+  .nx-avatar-square { border-radius: var(--nx-radius-md); }
+  .nx-avatar-group { display: inline-flex; }
+  .nx-avatar-group > .nx-avatar { box-shadow: 0 0 0 2px var(--nx-surface); }
+  .nx-avatar-group > .nx-avatar + .nx-avatar { margin-inline-start: -0.6rem; }
+}

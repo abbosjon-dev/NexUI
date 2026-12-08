@@ -1,0 +1,79 @@
+/* NexUI — utilities: display
+ * AUTO-GENERATED from tokens/tokens.json by scripts/build.mjs. Do not edit by hand. */
+@layer nx.utilities {
+  .nx-d-none { display: none; }
+  .nx-d-block { display: block; }
+  .nx-d-inline { display: inline; }
+  .nx-d-inline-block { display: inline-block; }
+  .nx-d-flex { display: flex; }
+  .nx-d-inline-flex { display: inline-flex; }
+  .nx-d-grid { display: grid; }
+  .nx-d-inline-grid { display: inline-grid; }
+  .nx-d-contents { display: contents; }
+  @media (min-width: 576px) {
+    .nx-d-sm-none { display: none; }
+    .nx-d-sm-block { display: block; }
+    .nx-d-sm-inline { display: inline; }
+    .nx-d-sm-inline-block { display: inline-block; }
+    .nx-d-sm-flex { display: flex; }
+    .nx-d-sm-inline-flex { display: inline-flex; }
+    .nx-d-sm-grid { display: grid; }
+    .nx-d-sm-inline-grid { display: inline-grid; }
+    .nx-d-sm-contents { display: contents; }
+  }
+  @media (min-width: 768px) {
+    .nx-d-md-none { display: none; }
+    .nx-d-md-block { display: block; }
+    .nx-d-md-inline { display: inline; }
+    .nx-d-md-inline-block { display: inline-block; }
+    .nx-d-md-flex { display: flex; }
+    .nx-d-md-inline-flex { display: inline-flex; }
+    .nx-d-md-grid { display: grid; }
+    .nx-d-md-inline-grid { display: inline-grid; }
+    .nx-d-md-contents { display: contents; }
+  }
+  @media (min-width: 992px) {
+    .nx-d-lg-none { display: none; }
+    .nx-d-lg-block { display: block; }
+    .nx-d-lg-inline { display: inline; }
+    .nx-d-lg-inline-block { display: inline-block; }
+    .nx-d-lg-flex { display: flex; }
+    .nx-d-lg-inline-flex { display: inline-flex; }
+    .nx-d-lg-grid { display: grid; }
+    .nx-d-lg-inline-grid { display: inline-grid; }
+    .nx-d-lg-contents { display: contents; }
+  }
+  @media (min-width: 1200px) {
+    .nx-d-xl-none { display: none; }
+    .nx-d-xl-block { display: block; }
+    .nx-d-xl-inline { display: inline; }
+    .nx-d-xl-inline-block { display: inline-block; }
+    .nx-d-xl-flex { display: flex; }
+    .nx-d-xl-inline-flex { display: inline-flex; }
+    .nx-d-xl-grid { display: grid; }
+    .nx-d-xl-inline-grid { display: inline-grid; }
+    .nx-d-xl-contents { display: contents; }
+  }
+  @media (min-width: 1400px) {
+    .nx-d-2xl-none { display: none; }
+    .nx-d-2xl-block { display: block; }
+    .nx-d-2xl-inline { display: inline; }
+    .nx-d-2xl-inline-block { display: inline-block; }
+    .nx-d-2xl-flex { display: flex; }
+    .nx-d-2xl-inline-flex { display: inline-flex; }
+    .nx-d-2xl-grid { display: grid; }
+    .nx-d-2xl-inline-grid { display: inline-grid; }
+    .nx-d-2xl-contents { display: contents; }
+  }
+  @media print {
+    .nx-d-print-none { display: none !important; }
+    .nx-d-print-block { display: block !important; }
+    .nx-d-print-inline { display: inline !important; }
+    .nx-d-print-inline-block { display: inline-block !important; }
+    .nx-d-print-flex { display: flex !important; }
+    .nx-d-print-inline-flex { display: inline-flex !important; }
+    .nx-d-print-grid { display: grid !important; }
+    .nx-d-print-inline-grid { display: inline-grid !important; }
+    .nx-d-print-contents { display: contents !important; }
+  }
+}

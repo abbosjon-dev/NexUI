@@ -1,0 +1,8 @@
+node_modules/
+nexui/
+nexui.config.json
+*.log
+.DS_Store
+test-results/
+test/fixtures/**/bin/
+test/fixtures/**/obj/

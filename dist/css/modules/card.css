@@ -1,0 +1,23 @@
+/*! NexUI v1.0.0 | MIT License | https://github.com/abbosjon-dev/NexUI */
+@layer nx.reset, nx.base, nx.layout, nx.components, nx.utilities;
+/* NexUI — card | requires: core */
+@layer nx.components {
+  .nx-card {
+    display: flex; flex-direction: column; min-width: 0;
+    background: var(--nx-surface); color: var(--nx-fg);
+    border: 1px solid var(--nx-border); border-radius: var(--nx-radius-lg);
+    box-shadow: var(--nx-shadow-sm); overflow: hidden;
+  }
+  .nx-card-header, .nx-card-footer { padding: var(--nx-space-4) var(--nx-space-5); background: var(--nx-bg-subtle); }
+  .nx-card-header { border-block-end: 1px solid var(--nx-border); font-weight: var(--nx-font-weight-semibold); }
+  .nx-card-footer { border-block-start: 1px solid var(--nx-border); margin-block-start: auto; }
+  .nx-card-body { padding: var(--nx-space-5); flex: 1 1 auto; }
+  .nx-card-title { font-size: var(--nx-font-size-lg); font-weight: var(--nx-font-weight-semibold); margin-block-end: var(--nx-space-2); }
+  .nx-card-text { color: var(--nx-fg-muted); margin-block-end: var(--nx-space-3); }
+  .nx-card-img { width: 100%; object-fit: cover; }
+  .nx-card-hover { transition: transform var(--nx-duration-normal), box-shadow var(--nx-duration-normal); }
+  .nx-card-hover:hover { transform: translateY(-2px); box-shadow: var(--nx-shadow-lg); }
+  .nx-card-flat { box-shadow: none; }
+  .nx-card-horizontal { flex-direction: row; }
+  .nx-card-horizontal > .nx-card-img { width: 40%; }
+}
